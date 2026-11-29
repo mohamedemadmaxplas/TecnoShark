@@ -3,10 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TecnoSharkCompany</title>
+    <title>CITY TECH | حلول البرمجيات والتكنولوجيا</title>
    <!-- ==================== المكتبات الأساسية ==================== -->
 <script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script>
+tailwind.config={theme:{extend:{
+ fontFamily:{sans:['Cairo','Segoe UI','Tahoma','sans-serif']},
+ colors:{
+  blue:{50:'#eef6ff',100:'#dcecff',200:'#b9d9ff',300:'#84bdff',400:'#3d97ff',500:'#1e7bff',600:'#0b57e8',700:'#0a43bd',800:'#0b3290',900:'#0a2468',950:'#060f33'},
+  indigo:{50:'#eef3ff',100:'#dfe8ff',200:'#c3d3ff',300:'#98b2ff',400:'#5f86f5',500:'#2f5fe0',600:'#1745b8',700:'#0f3290',800:'#0a2470',900:'#071a52',950:'#030a22'}
+ }}}};
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0b57e8">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 <!-- ==================== Firebase ==================== -->
 <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
@@ -24,29 +35,29 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jsonwebtoken/9.0.0/jwt.min.js"></script>
 
 <!-- الوصف التعريفي - يظهر في نتائج البحث -->
-<meta name="description" content="TecnoShark شريكك في التحول الرقمي. نقدم حلول برمجية متكاملة: تطوير مواقع، تطبيقات موبايل، وأنظمة إدارة ذكية (ERP، POS، الحضور) بأعلى جودة. وفر وقتك وزد أرباحك مع حلولنا في مصر.">
+<meta name="description" content="CITY TECH شريكك في التحول الرقمي. نقدم حلول برمجية متكاملة: تطوير مواقع، تطبيقات موبايل، وأنظمة إدارة ذكية (ERP، POS، الحضور) بأعلى جودة. وفر وقتك وزد أرباحك مع حلولنا في مصر.">
 
 <!-- الكلمات المفتاحية - لمساعدة محركات البحث -->
-<meta name="keywords" content="شركة برمجيات, تصميم مواقع, تطوير تطبيقات, حلول رقمية, TecnoShark, أنظمة إدارة, برنامج نقاط بيع, نظام حضور وغياب, برمجة, تطوير ويب, مصر, حلول سحابية, نظام محاسبة">
+<meta name="keywords" content="شركة برمجيات, تصميم مواقع, تطوير تطبيقات, حلول رقمية, CITY TECH, أنظمة إدارة, برنامج نقاط بيع, نظام حضور وغياب, برمجة, تطوير ويب, مصر, حلول سحابية, نظام محاسبة">
 
 <!-- معلومات المؤلف وحقوق النشر -->
-<meta name="author" content="TecnoShark">
-<meta name="copyright" content="TecnoShark">
+<meta name="author" content="CITY TECH">
+<meta name="copyright" content="CITY TECH">
 <meta name="robots" content="index, follow">
 
 <!-- 2. تحسين المشاركة في وسائل التواصل الاجتماعي (Open Graph) -->
-<meta property="og:title" content="TecnoShark | منصة البرمجيات والحلول الرقمية">
+<meta property="og:title" content="CITY TECH | منصة البرمجيات والحلول الرقمية">
 <meta property="og:description" content="شريكك الموثوق في عالم البرمجيات والحلول الرقمية. نقدم خدمات متكاملة في تصميم وتطوير المواقع والتطبيقات.">
-<meta property="og:image" content="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png">
+<meta property="og:image" content="city.png">
 <meta property="og:url" content="https://tecno-shark.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
 
 <!-- 3. تحسين المشاركة في تويتر (Twitter Cards) -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="TecnoShark | منصة البرمجيات والحلول الرقمية">
+<meta name="twitter:title" content="CITY TECH | منصة البرمجيات والحلول الرقمية">
 <meta name="twitter:description" content="شريكك الموثوق في عالم البرمجيات والحلول الرقمية.">
-<meta name="twitter:image" content="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png">
+<meta name="twitter:image" content="city.png">
 
 <!-- 4. الرابط الأساسي (لتجنب مشاكل المحتوى المكرر) -->
 <link rel="canonical" href="https://tecno-shark.vercel.app/">
@@ -60,26 +71,26 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <!-- الطريقة الأساسية -->
-<link rel="icon" type="image/png" sizes="32x32" href="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png">
-<link rel="icon" type="image/png" sizes="16x16" href="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png">
+<link rel="icon" type="image/png" sizes="32x32" href="city.png">
+<link rel="icon" type="image/png" sizes="16x16" href="city.png">
 
 <!-- لأجهزة أبل (آيفون - آيباد) -->
-<link rel="apple-touch-icon" sizes="180x180" href="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png">
+<link rel="apple-touch-icon" sizes="180x180" href="city.png">
 
 <!-- للإصدارات القديمة -->
-<link rel="shortcut icon" href="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" type="image/x-icon">
+<link rel="shortcut icon" href="city.png" type="image/x-icon">
 
 <!-- الطريقة المختصرة (بتشتغل في كل المتصفحات) -->
-<link rel="icon" href="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png">
+<link rel="icon" href="city.png">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "TecnoShark",
+  "name": "CITY TECH",
   "description": "شركة رائدة في البرمجيات والحلول الرقمية في مصر.",
   "url": "https://tecno-shark.vercel.app/",
-  "logo": "https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png",
+  "logo": "city.png",
   "contactPoint": {
     "@type": "ContactPoint",
     "telephone": "+201144100018",
@@ -210,11 +221,11 @@
         .menu-btn:hover { opacity: 0.8; }
         .sidebar-link { transition: all 0.3s ease; border-radius: 12px; }
         .sidebar-link:hover { background: rgba(59, 130, 246, 0.3); padding-right: 8px; }
-        .user-sidebar-card { background: linear-gradient(135deg, #2563eb, #1e40af); }
+        .user-sidebar-card { background: linear-gradient(135deg, #0b57e8, #0b3290); }
         .nav-logo { transition: transform 0.3s ease; cursor: pointer; }
         .nav-logo:hover { transform: scale(1.05); }
         #userNameHome { cursor: pointer; transition: color 0.3s ease; }
-        #userNameHome:hover { color: #2563eb; }
+        #userNameHome:hover { color: #0b57e8; }
         .service-card { opacity: 0; animation: fadeInUp 0.6s ease forwards; }
         .service-card:nth-child(1) { animation-delay: 0.1s; }
         .service-card:nth-child(2) { animation-delay: 0.2s; }
@@ -271,7 +282,7 @@
         }
 
         .compose-btn {
-            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            background: linear-gradient(135deg, #1e7bff, #0a43bd);
             transition: all 0.3s ease;
         }
 
@@ -537,12 +548,12 @@
         }
 
         .filter-btn.active {
-            background: #2563eb !important;
+            background: #0b57e8 !important;
             color: white !important;
         }
 
         .filter-btn.active:hover {
-            background: #1d4ed8 !important;
+            background: #0a43bd !important;
         }
 
         /* ==================== بطاقات الاجتماعات ==================== */
@@ -564,7 +575,7 @@
 
         .meeting-card .status-upcoming {
             background: #dbeafe;
-            color: #1e40af;
+            color: #0b3290;
         }
 
         .meeting-card .status-live {
@@ -651,7 +662,7 @@
 
         .meeting-chat-panel .chat-messages .msg .sender {
             font-size: 11px;
-            color: #60a5fa;
+            color: #3d97ff;
             font-weight: bold;
             margin-bottom: 2px;
         }
@@ -694,7 +705,7 @@
             padding: 8px 14px;
             border-radius: 20px;
             border: none;
-            background: #3b82f6;
+            background: #1e7bff;
             color: #fff;
             cursor: pointer;
             font-size: 13px;
@@ -702,7 +713,7 @@
         }
 
         .meeting-chat-panel .chat-input button:hover {
-            background: #2563eb;
+            background: #0b57e8;
         }
 
         /* ==================== شريط المشاركين ==================== */
@@ -2272,11 +2283,11 @@
 }
 
 .screen-share-layout .screen-main .screen-controls-overlay button.fullscreen-btn {
-    background: #3b82f6;
+    background: #1e7bff;
 }
 
 .screen-share-layout .screen-main .screen-controls-overlay button.fullscreen-btn:hover {
-    background: #2563eb;
+    background: #0b57e8;
 }
 
 /* ==================== البطاقات المصغرة في وضع شير سكرين ==================== */
@@ -2500,8 +2511,8 @@
 }
 
 .meeting-controls button.active {
-    background: #3b82f6;
-    border-color: #3b82f6;
+    background: #1e7bff;
+    border-color: #1e7bff;
 }
 
 .meeting-controls button.inactive {
@@ -2615,7 +2626,7 @@
 }
 
 .meeting-header .meeting-title i {
-    color: #3b82f6;
+    color: #1e7bff;
     margin-left: 8px;
 }
 
@@ -2906,11 +2917,11 @@
 }
 
 .screen-share-wrapper .screen-controls-overlay .fullscreen-btn {
-    background: #3b82f6;
+    background: #1e7bff;
 }
 
 .screen-share-wrapper .screen-controls-overlay .fullscreen-btn:hover {
-    background: #2563eb;
+    background: #0b57e8;
 }
 
 .screen-share-wrapper .screen-controls-overlay .stop-screen-btn {
@@ -3029,8 +3040,8 @@
 }
 
 .meeting-controls-bottom button.active {
-    background: #3b82f6;
-    border-color: #3b82f6;
+    background: #1e7bff;
+    border-color: #1e7bff;
 }
 
 .meeting-controls-bottom button.inactive {
@@ -3361,7 +3372,7 @@
 .host-control-btn {
     background: rgba(59,130,246,0.2) !important;
     border: 1px solid rgba(59,130,246,0.3) !important;
-    color: #60a5fa !important;
+    color: #3d97ff !important;
     padding: 4px 10px !important;
     border-radius: 12px !important;
     cursor: pointer !important;
@@ -3686,7 +3697,7 @@
 
 /* تنسيق الروابط في رسائل الشات */
 #ticketChatMessages a {
-    color: #2563eb !important;
+    color: #0b57e8 !important;
     text-decoration: underline !important;
     cursor: pointer !important;
     font-weight: 500 !important;
@@ -3695,23 +3706,23 @@
 }
 
 #ticketChatMessages a:hover {
-    color: #1d4ed8 !important;
+    color: #0a43bd !important;
     text-decoration: underline !important;
     opacity: 0.85 !important;
 }
 
 #ticketChatMessages a:active {
-    color: #1e40af !important;
+    color: #0b3290 !important;
     transform: scale(0.98) !important;
 }
 
 /* تنسيق الروابط في رسائل البوت (خلفية زرقاء) */
 #ticketChatMessages .bg-blue-100 a {
-    color: #1e40af !important;
+    color: #0b3290 !important;
 }
 
 #ticketChatMessages .bg-blue-100 a:hover {
-    color: #1e3a8a !important;
+    color: #0a2468 !important;
 }
 
 /* تنسيق الروابط في رسائل المستخدم (خلفية خضراء) */
@@ -3764,7 +3775,7 @@
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #2563eb, #1d4ed8, #7c3aed);
+    background: linear-gradient(135deg, #0b57e8, #0a43bd, #7c3aed);
     border: none;
     box-shadow: 0 4px 20px rgba(37, 99, 235, 0.4);
     display: flex;
@@ -3991,7 +4002,7 @@
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #2563eb, #1d4ed8, #7c3aed);
+    background: linear-gradient(135deg, #0b57e8, #0a43bd, #7c3aed);
     border: none;
     box-shadow: 0 4px 20px rgba(37, 99, 235, 0.4);
     display: flex;
@@ -4224,7 +4235,7 @@
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #2563eb, #1d4ed8, #7c3aed);
+    background: linear-gradient(135deg, #0b57e8, #0a43bd, #7c3aed);
     border: none;
     box-shadow: 0 4px 20px rgba(37, 99, 235, 0.4);
     display: flex;
@@ -4808,13 +4819,13 @@
     justify-content: center;
     font-size: 36px;
     background: #eff6ff;
-    color: #3b82f6;
+    color: #1e7bff;
     transition: all 0.5s ease;
 }
 
 .upload-progress-modal .icon-container.uploading {
     background: #eff6ff;
-    color: #3b82f6;
+    color: #1e7bff;
     animation: pulseIcon 1s ease-in-out infinite;
 }
 
@@ -4850,7 +4861,7 @@
 
 .upload-progress-modal .file-name {
     font-weight: 600;
-    color: #2563eb;
+    color: #0b57e8;
     word-break: break-all;
 }
 
@@ -4869,7 +4880,7 @@
     height: 100%;
     width: 0%;
     border-radius: 10px;
-    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #3b82f6);
+    background: linear-gradient(90deg, #1e7bff, #8b5cf6, #1e7bff);
     background-size: 200% 100%;
     transition: width 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
     animation: progressShine 1.5s linear infinite;
@@ -4944,12 +4955,12 @@
 }
 
 .upload-progress-modal .btn-group .btn-primary {
-    background: #3b82f6;
+    background: #1e7bff;
     color: white;
 }
 
 .upload-progress-modal .btn-group .btn-primary:hover {
-    background: #2563eb;
+    background: #0b57e8;
     transform: translateY(-2px);
     box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
 }
@@ -4986,7 +4997,7 @@
 
 /* ✅ شريط التقدم مع تأثير متحرك */
 #storageBar {
-    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #3b82f6);
+    background: linear-gradient(90deg, #1e7bff, #8b5cf6, #1e7bff);
     background-size: 200% 100%;
     transition: width 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
@@ -5033,7 +5044,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #3b82f6;
+    color: #1e7bff;
 }
 
 .storage-card .storage-used {
@@ -5050,7 +5061,7 @@
 .storage-card .storage-percent {
     font-size: 11px;
     font-weight: 700;
-    color: #3b82f6;
+    color: #1e7bff;
     background: #eff6ff;
     padding: 2px 10px;
     border-radius: 20px;
@@ -5108,11 +5119,11 @@
     border-radius: 10px;
 }
 .custom-scrollbar::-webkit-scrollbar-thumb {
-    background: #3b82f6;
+    background: #1e7bff;
     border-radius: 10px;
 }
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-    background: #2563eb;
+    background: #0b57e8;
 }
 /* ==================== تنسيق نص من نحن ==================== */
 #typingContainer {
@@ -5132,14 +5143,14 @@
     display: block;
     margin-top: 15px;
     margin-bottom: 8px;
-    background: linear-gradient(135deg, #1e3a5f, #2563eb);
+    background: linear-gradient(135deg, #1e3a5f, #0b57e8);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
 }
 
 #typingContainer .highlight {
-    color: #2563eb;
+    color: #0b57e8;
     font-weight: 600;
 }
 
@@ -5166,7 +5177,7 @@
     content: "▸";
     position: absolute;
     right: 5px;
-    color: #2563eb;
+    color: #0b57e8;
     font-weight: bold;
 }
 
@@ -5228,17 +5239,17 @@
 }
 
 #typingContainer::-webkit-scrollbar-thumb {
-    background: #3b82f6;
+    background: #1e7bff;
     border-radius: 10px;
 }
 
 #typingContainer::-webkit-scrollbar-thumb:hover {
-    background: #2563eb;
+    background: #0b57e8;
 }
 
 /* ==================== تنسيق الروابط ==================== */
 #typingText a {
-    color: #2563eb !important;
+    color: #0b57e8 !important;
     text-decoration: none !important;
     font-weight: 600 !important;
     cursor: pointer !important;
@@ -5253,9 +5264,9 @@
 }
 
 #typingText a:hover {
-    color: #1d4ed8 !important;
+    color: #0a43bd !important;
     background: rgba(37, 99, 235, 0.15) !important;
-    border-color: #2563eb !important;
+    border-color: #0b57e8 !important;
     transform: translateY(-1px) !important;
     box-shadow: 0 2px 10px rgba(37, 99, 235, 0.15) !important;
 }
@@ -5315,12 +5326,12 @@
 }
 
 #typingContainer::-webkit-scrollbar-thumb {
-    background: #3b82f6;
+    background: #1e7bff;
     border-radius: 10px;
 }
 
 #typingContainer::-webkit-scrollbar-thumb:hover {
-    background: #2563eb;
+    background: #0b57e8;
 }
 
 /* ✅ مؤشر الكتابة */
@@ -5328,7 +5339,7 @@
     display: inline-block;
     width: 2px;
     height: 24px;
-    background: #2563eb;
+    background: #0b57e8;
     margin-right: 2px;
     animation: blink 0.8s step-end infinite;
     vertical-align: text-bottom;
@@ -5526,6 +5537,55 @@
 
 
     </style>
+<style id="citytech-theme">
+/* ===== CITY TECH theme (from logo: navy + royal blue + cyan) ===== */
+:root{--ct-navy:#060f33;--ct-navy2:#0a2468;--ct-blue:#0b57e8;--ct-sky:#1e90ff;--ct-cyan:#22b8ff;--ct-ice:#eef6ff}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo','Segoe UI',Tahoma,sans-serif!important;color:#0f1b3d;background:linear-gradient(135deg,#eef6ff 0%,#e4edff 55%,#dbe7ff 100%)!important;background-attachment:fixed}
+button,input,select,textarea{font-family:inherit}
+::selection{background:var(--ct-blue);color:#fff}
+*{scrollbar-width:thin;scrollbar-color:#7fa8f5 transparent}
+nav{background:rgba(255,255,255,.88)!important;backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid rgba(11,87,232,.14);box-shadow:0 6px 28px rgba(6,15,51,.07)!important}
+img[src="city.png"]{object-fit:contain;background:#fff;filter:drop-shadow(0 6px 14px rgba(11,87,232,.30))}
+.hero-section{background:radial-gradient(1200px 500px at 80% -10%,rgba(34,184,255,.28),transparent 60%),radial-gradient(900px 480px at 10% 110%,rgba(30,123,255,.30),transparent 60%),linear-gradient(135deg,#060f33,#0a2468 55%,#0b3290)}
+.hero-section::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(circle at 50% 40%,#000,transparent 75%);-webkit-mask-image:radial-gradient(circle at 50% 40%,#000,transparent 75%);pointer-events:none}
+.hero-section h1{letter-spacing:.5px;text-shadow:0 6px 30px rgba(34,184,255,.45)}
+.shadow-xl,.shadow-2xl,.shadow-lg{box-shadow:0 14px 44px rgba(11,87,232,.13)!important}
+.rounded-2xl,.rounded-3xl{border:1px solid rgba(11,87,232,.08)}
+button{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+button.bg-blue-600:hover,button.bg-green-600:hover,.bg-gradient-to-r:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(11,87,232,.28)}
+input:focus,textarea:focus,select:focus{outline:none!important;border-color:var(--ct-blue)!important;box-shadow:0 0 0 3px rgba(11,87,232,.18)!important}
+.ct-lang-btn{display:inline-flex;align-items:center;gap:.35rem;padding:.32rem .75rem;border-radius:999px;border:1.5px solid var(--ct-blue);color:var(--ct-blue);background:#fff;font-weight:800;font-size:.78rem;cursor:pointer;white-space:nowrap}
+.ct-lang-btn:hover{background:var(--ct-blue);color:#fff}
+.ct-launch i{animation:ctRocket 2.2s ease-in-out infinite}
+@keyframes ctRocket{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-2px,-4px) rotate(-8deg)}}
+/* bot / chat messages */
+.ct-msg{line-height:1.75}
+.ct-msg .ct-h{font-size:1.06rem;font-weight:800;color:#0a2468;margin:0 0 .35rem}
+.ct-msg .ct-p{font-size:.92rem;margin:.1rem 0}
+.ct-msg .ct-li{display:flex;gap:.5rem;align-items:flex-start;font-size:.9rem;margin:.18rem 0}
+.ct-msg .ct-dot{flex:0 0 7px;height:7px;margin-top:.62rem;border-radius:50%;background:linear-gradient(135deg,var(--ct-cyan),var(--ct-blue))}
+.ct-msg .ct-note{font-size:.76rem;color:#51608a;background:rgba(11,87,232,.06);border-radius:8px;padding:.3rem .55rem;margin:.3rem 0}
+.ct-msg .ct-gap{height:.4rem}
+.ct-msg strong{font-weight:800;color:#0a2468}
+.ct-msg a.ct-link{color:var(--ct-blue);font-weight:700;text-decoration:underline;word-break:break-all}
+/* trial box inside add-program modal */
+#addProgramModal .modal-content{max-height:92vh;overflow-y:auto}
+.ct-trial-box{border:1.5px dashed rgba(11,87,232,.45);background:linear-gradient(135deg,#f3f8ff,#eaf2ff);border-radius:14px;padding:.85rem}
+.ct-trial-box .ct-trial-title{font-weight:800;color:#0a2468;margin-bottom:.5rem}
+.ct-trial-box .ct-trial-title span{font-weight:500;font-size:.72rem;color:#51608a}
+.ct-trial-box label{display:block;font-size:.8rem;font-weight:700;color:#334172;margin:.4rem 0 .2rem}
+.ct-trial-box input,.ct-trial-box textarea{width:100%;padding:.55rem .7rem;border:1px solid #c7d6f5;border-radius:10px;background:#fff}
+.ct-trial-badge{display:inline-block;margin-inline-start:.5rem;padding:.05rem .5rem;border-radius:999px;font-size:.7rem;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--ct-cyan),var(--ct-blue))}
+html.lang-en body{letter-spacing:0}
+
+/* floating bot: label on the left of the button */
+.bot-float-container{flex-direction:row!important}
+.bot-float-container .bot-label{transform:translateX(20px) scale(.9)!important;background:linear-gradient(135deg,#060f33,#0a2468)!important;border:1px solid rgba(34,184,255,.35)!important}
+.bot-float-container:hover .bot-label{transform:translateX(0) scale(1)!important}
+.bot-float-container.bot-exit .bot-label{transform:translateX(20px) scale(.9)!important}
+
+</style>
 </head>
 <body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
 
@@ -5606,17 +5666,18 @@
                 <div class="nav-logo flex items-center gap-1.5 sm:gap-2 cursor-pointer" 
                      onclick="goToHomePage()" 
                      title="العودة للصفحة الرئيسية">
-                    <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" 
-                         alt="TecnoShark" 
+                    <img src="city.png" 
+                         alt="CITY TECH" 
                          class="w-7 h-7 sm:w-10 sm:h-10 rounded-full shadow-md border-2 border-blue-100">
                     <span class="text-base sm:text-2xl font-bold text-gray-800 whitespace-nowrap">
-                        Tecno<span class="text-blue-600">Shark</span>
+                        CITY <span class="text-blue-600">TECH</span>
                     </span>
                 </div>
             </div>
 
             <!-- ===== القسم الأيمن: معلومات المستخدم ===== -->
             <div id="userSectionHome" class="flex items-center gap-1.5 sm:gap-3">
+<button id="langToggleBtn" type="button" onclick="ctToggleLang()" class="ct-lang-btn" title="Language / اللغة" data-no-i18n><i class="fas fa-language"></i><span class="ct-lang-label">EN</span></button>
                 
                 <!-- ✅ حالة تسجيل الدخول -->
                 <div id="loginBtnAreaHome">
@@ -5673,16 +5734,16 @@
             <div class="text-center">
                 <!-- الشعار -->
                 <div class="animate-fade-scale">
-                    <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" 
-                         alt="TecnoShark" 
+                    <img src="city.png" 
+                         alt="CITY TECH" 
                          class="w-20 h-20 sm:w-28 sm:h-28 mx-auto mb-4 rounded-full shadow-2xl border-4 border-white/30 hover:scale-110 transition-transform duration-500">
                 </div>
                 
               <h1 class="text-3xl sm:text-5xl md:text-6xl font-bold text-white mb-3 animate-fade-up delay-100">
-    Tecno<span class="text-blue-400">Shark</span>  <!-- غير اللون لأزرق فاتح ولكن على خلفية داكنة -->
+    CITY <span class="text-blue-400">TECH</span>  <!-- غير اللون لأزرق فاتح ولكن على خلفية داكنة -->
 </h1>
                 <p class="text-base sm:text-xl text-blue-200 animate-fade-up delay-200">
-                    🦈 Turning Ideas Into Digital Reality
+                    🔷 Turning Ideas Into Digital Reality
                 </p>
                 
                 <!-- الوصف -->
@@ -5694,7 +5755,7 @@
                 <div class="mt-6 flex flex-wrap gap-3 justify-center animate-fade-up delay-400">
                     <button onclick="showLoginPage()" 
                             class="bg-white text-blue-600 px-5 sm:px-8 py-2.5 sm:py-3 rounded-full font-bold hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 text-sm sm:text-base">
-                        <i class="fas fa-user-plus ml-2"></i> ابدأ الآن
+                        <i class="fas fa-rocket ml-2 ct-launch"></i> ابدأ الآن
                     </button>
                     
                     <button onclick="goToAboutUsPage()" 
@@ -5811,14 +5872,14 @@
         <div class="container mx-auto px-4">
             <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
                 <div class="flex items-center gap-3">
-                    <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" 
-                         alt="TecnoShark" 
+                    <img src="city.png" 
+                         alt="CITY TECH" 
                          class="w-8 h-8 rounded-full border-2 border-blue-400">
-                    <span class="text-lg font-bold">Tecno<span class="text-blue-400">Shark</span></span>
+                    <span class="text-lg font-bold">CITY <span class="text-blue-400">TECH</span></span>
                 </div>
                 
                 <div class="flex flex-wrap gap-3 justify-center">
-                    <a href="https://wa.me/201035636654" target="_blank" 
+                    <a href="https://wa.me/201144100018" target="_blank" 
                        class="bg-green-600 hover:bg-green-700 text-white px-3 sm:px-4 py-1.5 rounded-full text-sm transition flex items-center gap-1.5">
                         <i class="fab fa-whatsapp"></i> واتساب
                     </a>
@@ -5834,8 +5895,8 @@
             </div>
             
             <div class="border-t border-gray-800 mt-4 pt-4 text-center text-xs sm:text-sm text-gray-500">
-                <p>&copy; 2026 TecnoShark - جميع الحقوق محفوظة</p>
-                <p class="mt-1">🦈 صنع في مصر ❤️</p>
+                <p>&copy; 2026 CITY TECH - جميع الحقوق محفوظة</p>
+                <p class="mt-1">🔷 صنع في مصر ❤️</p>
             </div>
         </div>
     </footer>
@@ -5845,9 +5906,9 @@
 <div id="loginPage" class="hidden page-container flex items-center justify-center py-12">
     <div class="bg-white rounded-2xl shadow-xl p-8 max-w-md w-full mx-4 animate-fade-scale">
         <div class="text-center mb-6">
-            <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
+            <img src="city.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
             <h1 class="text-2xl font-bold">تسجيل الدخول</h1>
-            <p class="text-gray-500 text-sm">أهلاً بك في TecnoShark</p>
+            <p class="text-gray-500 text-sm">أهلاً بك في CITY TECH</p>
         </div>
         
         <div class="mb-4">
@@ -5891,14 +5952,14 @@
         <div class="container mx-auto px-6">
             <div class="bg-white rounded-3xl shadow-xl overflow-hidden animate-fade-scale">
                 <div class="bg-gradient-to-r from-blue-600 to-indigo-600 p-8 text-white text-center">
-                    <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="Logo" class="w-24 h-24 mx-auto mb-4 rounded-full border-4 border-white shadow-lg animate-fade-scale">
-                    <h1 class="text-3xl font-bold animate-fade-up delay-100">TecnoShark</h1>
+                    <img src="city.png" alt="Logo" class="w-24 h-24 mx-auto mb-4 rounded-full border-4 border-white shadow-lg animate-fade-scale">
+                    <h1 class="text-3xl font-bold animate-fade-up delay-100">CITY TECH</h1>
                     <p class="text-blue-100 mt-2 animate-fade-up delay-200">شريكك الموثوق في عالم البرمجيات والحلول الرقمية</p>
                 </div>
                 <div class="p-8">
                     <div class="mb-8 animate-fade-up delay-300">
                         <h2 class="text-2xl font-bold text-gray-800 mb-4"><i class="fas fa-info-circle text-blue-600 ml-2"></i> نبذة عنا</h2>
-                        <p class="text-gray-600 leading-relaxed">تأسست شركة TecnoShark لتكون رائدة في مجال تقديم الحلول البرمجية والرقمية المتكاملة. نهدف إلى تمكين الأعمال من خلال أحدث التقنيات والحلول المبتكرة التي تلبي احتياجات العصر الرقمي.</p>
+                        <p class="text-gray-600 leading-relaxed">تأسست شركة CITY TECH لتكون رائدة في مجال تقديم الحلول البرمجية والرقمية المتكاملة. نهدف إلى تمكين الأعمال من خلال أحدث التقنيات والحلول المبتكرة التي تلبي احتياجات العصر الرقمي.</p>
                     </div>
                     <div class="grid md:grid-cols-2 gap-6 mb-8">
                         <div class="bg-blue-50 rounded-2xl p-6 animate-slide-right delay-400">
@@ -5963,7 +6024,7 @@
     <div id="registerPage" class="hidden page-container flex items-center justify-center py-12">
         <div class="bg-white rounded-2xl shadow-xl p-8 max-w-md w-full mx-4">
             <div class="text-center mb-4">
-                <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="Logo" class="w-16 h-16 mx-auto mb-2 rounded-full shadow-md">
+                <img src="city.png" alt="Logo" class="w-16 h-16 mx-auto mb-2 rounded-full shadow-md">
             </div>
             <div class="mb-8">
                 <div class="flex justify-between mb-2">
@@ -6021,7 +6082,7 @@
             <div id="step5" class="step hidden">
                 <h2 class="text-xl font-bold mb-4 text-center">الشروط والأحكام</h2>
                 <div class="bg-gray-50 p-4 rounded-lg mb-4 max-h-60 overflow-y-auto text-sm">
-                    <p class="font-bold mb-2">📜 شروط استخدام TecnoShark:</p>
+                    <p class="font-bold mb-2">📜 شروط استخدام CITY TECH:</p>
                     <p>1. أنا أوافق على معالجة بياناتي الشخصية وفقاً لسياسة الخصوصية.</p>
                     <p>2. أنا أوافق على استلام الإشعارات والبريد الإلكتروني.</p>
                     <p>3. أنا أتعهد بأن جميع البيانات التي أدخلتها صحيحة ودقيقة.</p>
@@ -6046,7 +6107,7 @@
         <div class="bg-white rounded-2xl shadow-xl p-8 max-w-md w-full mx-4">
             <div id="forgotStep1">
                 <div class="text-center mb-6">
-                    <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
+                    <img src="city.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
                     <h1 class="text-2xl font-bold">نسيت كلمة المرور</h1>
                     <p class="text-gray-500 text-sm">أدخل اسم المستخدم الخاص بك</p>
                 </div>
@@ -6060,7 +6121,7 @@
             
             <div id="forgotStep2" class="hidden">
                 <div class="text-center mb-6">
-                    <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
+                    <img src="city.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
                     <h1 class="text-2xl font-bold">تأكيد رقم الهاتف</h1>
                     <p class="text-gray-500 text-sm">أدخل رقم هاتفك للتأكيد</p>
                 </div>
@@ -6075,7 +6136,7 @@
             
             <div id="forgotStep3" class="hidden">
                 <div class="text-center mb-6">
-                    <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
+                    <img src="city.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
                     <h1 class="text-2xl font-bold">كلمة مرور جديدة</h1>
                     <p class="text-gray-500 text-sm">أدخل كلمة المرور الجديدة</p>
                 </div>
@@ -6091,7 +6152,7 @@
     <div id="dashboardPage" class="hidden page-container flex items-center justify-center py-12">
         <div class="bg-white rounded-2xl shadow-xl p-8 max-w-md w-full mx-4 animate-fade-scale">
             <div class="text-center mb-6">
-                <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="Logo" class="w-24 h-24 mx-auto mb-3 rounded-full shadow-md">
+                <img src="city.png" alt="Logo" class="w-24 h-24 mx-auto mb-3 rounded-full shadow-md">
                 <h1 class="text-2xl font-bold">لوحة التحكم</h1>
                 <p class="text-gray-500">مرحباً <span id="dashboardUserName" class="font-semibold text-blue-600"></span></p>
             </div>
@@ -6347,7 +6408,7 @@
             <div class="participants-info" id="headerParticipantsInfo">
                 <span>1 مشارك</span>
                 <div class="avatar-group">
-                    <div class="avatar-mini" style="background: #667eea;">أ</div>
+                    <div class="avatar-mini" style="background: #1e7bff;">أ</div>
                 </div>
             </div>
             <div class="meeting-controls-header">
@@ -6692,7 +6753,7 @@
     <div class="container mx-auto px-4">
         <!-- قفل المدير -->
         <div id="adminLockScreen" class="bg-white rounded-3xl shadow-xl p-8 max-w-md mx-auto text-center">
-            <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="Logo" class="w-20 h-20 mx-auto mb-4 rounded-full shadow-md">
+            <img src="city.png" alt="Logo" class="w-20 h-20 mx-auto mb-4 rounded-full shadow-md">
             <h2 class="text-2xl font-bold text-gray-800 mb-2">👑 لوحة المدير</h2>
             <p class="text-gray-500 text-sm mb-6">أدخل كلمة السر للوصول إلى لوحة التحكم</p>
             <div class="relative">
@@ -6955,6 +7016,20 @@
                           placeholder="مثال: يشمل التحديثات والدعم الفني لمدة عام"></textarea>
             </div>
             
+            
+            <!-- 🎁 التجربة المجانية -->
+            <div class="ct-trial-box mb-4">
+                <div class="ct-trial-title"><i class="fas fa-rocket ml-1"></i> التجربة المجانية <span>(اختياري — البوت هيعرضها للعميل لما يسأل ازاي يجرب)</span></div>
+                <label for="programTrialLink">رابط التجربة</label>
+                <input type="url" id="programTrialLink" dir="ltr" placeholder="https://example.com/demo">
+                <div class="grid grid-cols-2 gap-2">
+                    <div><label for="programTrialUser">اسم مستخدم التجربة</label><input type="text" id="programTrialUser" dir="ltr" placeholder="demo"></div>
+                    <div><label for="programTrialPass">الباسورد الافتراضي</label><input type="text" id="programTrialPass" dir="ltr" placeholder="123456"></div>
+                </div>
+                <label for="programTrialNote">ملاحظات التجربة (اختياري)</label>
+                <textarea id="programTrialNote" rows="2" placeholder="مثال: التجربة صالحة لمدة 7 أيام"></textarea>
+                <p class="text-xs text-gray-500 mt-2">💡 البوت هيقول للعميل: الأفضل يجرب على الكمبيوتر، ويعرض الرابط واليوزر والباسورد، وإن دي تجربة مجانية والبرنامج أوفلاين وفي منه نسخة أونلاين.</p>
+            </div>
             <div class="bg-blue-50 rounded-lg p-3 mb-4 text-sm text-blue-700">
                 <i class="fas fa-info-circle ml-1"></i>
                 سيتم عرض سعر البرنامج للعملاء عند السؤال عنه
@@ -7048,14 +7123,14 @@
     </div>
 </div>
 <div id="botFloatContainer" class="bot-float-container">
-    <span class="bot-label" id="botLabel">
-        <i class="fas fa-robot ml-1"></i> 
-        تحدث مع البوت
-    </span>
     <button class="bot-float-btn" id="botFloatBtn" title="فتح شات البوت">
         <i class="fas fa-robot"></i>
         <span class="bot-badge">●</span>
     </button>
+    <span class="bot-label" id="botLabel">
+        <i class="fas fa-robot ml-1"></i> 
+        تحدث مع البوت
+    </span>
 </div>
 
 <!-- ==================== نافذة تقدم الرفع ==================== -->
@@ -7189,8 +7264,8 @@
         <!-- الفوتر -->
         <div class="mt-6 bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg p-6">
             <div class="flex items-center justify-center gap-3 mb-4">
-                <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="TecnoShark" class="w-10 h-10 rounded-full border-2 border-blue-200 shadow-md">
-                <span class="text-xl font-bold text-gray-700">Tecno<span class="text-blue-600">Shark</span></span>
+                <img src="city.png" alt="CITY TECH" class="w-10 h-10 rounded-full border-2 border-blue-200 shadow-md">
+                <span class="text-xl font-bold text-gray-700">CITY <span class="text-blue-600">TECH</span></span>
                 <span class="text-xs text-gray-400 bg-gray-100 px-2 py-0.5 rounded-full">v2.0</span>
             </div>
             
@@ -7214,7 +7289,7 @@
             </div>
             
             <div class="flex justify-center gap-3 flex-wrap">
-                <a href="https://wa.me/201035636654" target="_blank" class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full text-sm transition-all hover:scale-105 shadow-md shadow-green-200">
+                <a href="https://wa.me/201144100018" target="_blank" class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full text-sm transition-all hover:scale-105 shadow-md shadow-green-200">
                     <i class="fab fa-whatsapp"></i> واتساب
                 </a>
                 <a href="https://www.facebook.com/share/18oMJ3PRYG/" target="_blank" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-full text-sm transition-all hover:scale-105 shadow-md shadow-blue-200">
@@ -7227,7 +7302,7 @@
             
             <div class="text-center mt-4 pt-3 border-t border-gray-100">
                 <p class="text-xs text-gray-400">
-                    &copy; 2026 <span class="font-bold text-gray-600">TecnoShark</span> - جميع الحقوق محفوظة
+                    &copy; 2026 <span class="font-bold text-gray-600">CITY TECH</span> - جميع الحقوق محفوظة
                 </p>
             </div>
         </div>
@@ -7236,7 +7311,7 @@
         
         <!-- حقوق النشر -->
         <p class="text-center text-xs text-gray-400 mt-6">
-            &copy; 2026 TecnoShark - جميع الحقوق محفوظة
+            &copy; 2026 CITY TECH - جميع الحقوق محفوظة
         </p>
     </div>
 </div>
@@ -7254,11 +7329,11 @@
                 </div>
                 
                 <div class="relative z-10">
-                    <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" 
-                         alt="TecnoShark" 
+                    <img src="city.png" 
+                         alt="CITY TECH" 
                          class="w-20 h-20 mx-auto mb-3 rounded-full border-4 border-white shadow-xl">
-                    <h1 class="text-3xl md:text-4xl font-bold">🦈 من نحن</h1>
-                    <p class="text-blue-200 mt-1 text-sm md:text-base">TecnoShark — Turning Ideas Into Digital Reality</p>
+                    <h1 class="text-3xl md:text-4xl font-bold">🔷 من نحن</h1>
+                    <p class="text-blue-200 mt-1 text-sm md:text-base">CITY TECH — Turning Ideas Into Digital Reality</p>
                 </div>
             </div>
             
@@ -7283,7 +7358,7 @@
                     <button onclick="goToHomePage()" class="bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-gray-300 transition font-semibold text-sm">
                         <i class="fas fa-arrow-right ml-2"></i> العودة
                     </button>
-                    <a href="https://wa.me/201035636654" target="_blank" class="bg-green-500 text-white px-6 py-2 rounded-full hover:bg-green-600 transition font-semibold text-sm inline-flex items-center">
+                    <a href="https://wa.me/201144100018" target="_blank" class="bg-green-500 text-white px-6 py-2 rounded-full hover:bg-green-600 transition font-semibold text-sm inline-flex items-center">
                         <i class="fab fa-whatsapp ml-2"></i> تواصل معنا
                     </a>
                 </div>
@@ -7819,7 +7894,7 @@ function createFullParticipantCard(participant, uid, index) {
     const isHost = participant.isHost;
     const isLocal = uid === currentUser?.uid;
     
-    const colors = ['#667eea', '#f5576c', '#4facfe', '#43e97b', '#fa709a', '#a18cd1'];
+    const colors = ['#1e7bff', '#f5576c', '#4facfe', '#43e97b', '#fa709a', '#a18cd1'];
     const color = colors[index % colors.length];
     
     const micEnabled = participant.micEnabled !== false;
@@ -8812,11 +8887,11 @@ function showAdminPanel() {
             }
         }
 
-const aboutUsText = `🦈 أهلاً بكم في TecnoShark
+const aboutUsText = `🔷 أهلاً بكم في CITY TECH
 
-أهلاً بكم في TecnoShark، فريق متخصص في صناعة الحلول الرقمية وتطوير المواقع والأنظمة والبرامج الحديثة.
+أهلاً بكم في CITY TECH، فريق متخصص في صناعة الحلول الرقمية وتطوير المواقع والأنظمة والبرامج الحديثة.
 
-نحن في TecnoShark نؤمن أن البرمجة ليست مجرد كتابة أكواد، بل هي القدرة على تحويل الفكرة إلى تجربة رقمية متكاملة، سريعة، ذكية، وعصرية.
+نحن في CITY TECH نؤمن أن البرمجة ليست مجرد كتابة أكواد، بل هي القدرة على تحويل الفكرة إلى تجربة رقمية متكاملة، سريعة، ذكية، وعصرية.
 
 نعمل على تطوير مشاريع تجمع بين التصميم الاحترافي، تجربة المستخدم، الأداء، الأمان، وسهولة الاستخدام، مع الاهتمام بأدق التفاصيل بدايةً من واجهة المستخدم وحتى طريقة عمل النظام بالكامل.
 
@@ -8912,7 +8987,7 @@ https://nabd-ten.vercel.app/
 https://kayan-cyan.vercel.app/
 
 ━━━━━━━━━━━━━━━━━━
-💻 برامج TecnoShark
+💻 برامج CITY TECH
 ━━━━━━━━━━━━━━━━━━
 
 بالإضافة إلى المواقع، نقوم بتطوير برامج وأنظمة متخصصة مصممة لحل احتياجات عملية حقيقية.
@@ -8975,7 +9050,7 @@ https://kayan-cyan.vercel.app/
 ✅ إمكانية العمل بدون إنترنت.
 
 ━━━━━━━━━━━━━━━━━━
-👨‍💻 قيادة TecnoShark
+👨‍💻 قيادة CITY TECH
 ━━━━━━━━━━━━━━━━━━
 
 👑 CEO & Founder
@@ -8985,7 +9060,7 @@ Mohamed Emad Abdelkader
 Abdelrahman Mohamed Sobhy
 
 ━━━━━━━━━━━━━━━━━━
-🦈 TecnoShark
+🔷 CITY TECH
 ━━━━━━━━━━━━━━━━━━
 
 We don't just build websites.
@@ -8993,7 +9068,7 @@ We build digital experiences.
 
 نحن لا نبني مجرد مواقع أو برامج، بل نصنع تجارب وحلولاً رقمية تجمع بين التصميم، البرمجة، الأداء، والابتكار.
 
-TecnoShark — Turning Ideas Into Digital Reality.`;
+CITY TECH — Turning Ideas Into Digital Reality.`;
 let typingIndex = 0;
 let typingTimeout = null;
 let isTypingComplete = false;
@@ -9046,11 +9121,11 @@ function startTypingEffect() {
                 const icon = getLinkIcon(fullLink);
                 
                 const linkHtml = `<a href="${fullLink}" target="_blank" rel="noopener noreferrer" 
-                                    style="color: #2563eb; text-decoration: underline; font-weight: 600; cursor: pointer; 
+                                    style="color: #0b57e8; text-decoration: underline; font-weight: 600; cursor: pointer; 
                                            transition: all 0.3s; display: inline-block; padding: 2px 8px; border-radius: 6px;
                                            background: rgba(37, 99, 235, 0.05);"
-                                    onmouseover="this.style.color='#1d4ed8'; this.style.background='rgba(37,99,235,0.15)';"
-                                    onmouseout="this.style.color='#2563eb'; this.style.background='rgba(37,99,235,0.05)';"
+                                    onmouseover="this.style.color='#0a43bd'; this.style.background='rgba(37,99,235,0.15)';"
+                                    onmouseout="this.style.color='#0b57e8'; this.style.background='rgba(37,99,235,0.05)';"
                                     onclick="event.stopPropagation(); window.open('${fullLink}', '_blank');">
                                     ${icon} ${fullLink}
                                 </a>`;
@@ -9139,7 +9214,7 @@ function convertLinksInText() {
             let cleanUrl = url.trim().replace(/[.,;:!?)]$/, '');
             let icon = getLinkIcon(cleanUrl);
             return `<a href="${cleanUrl}" target="_blank" rel="noopener noreferrer" 
-                    style="color: #2563eb; text-decoration: underline; font-weight: 600; cursor: pointer;"
+                    style="color: #0b57e8; text-decoration: underline; font-weight: 600; cursor: pointer;"
                     onclick="event.stopPropagation(); window.open('${cleanUrl}', '_blank');">
                     ${icon} ${cleanUrl}
                    </a>`;
@@ -9161,10 +9236,10 @@ function convertAllLinks() {
             let cleanUrl = url.trim().replace(/[.,;:!?)]$/, '');
             let icon = getLinkIcon(cleanUrl);
             return `<a href="${cleanUrl}" target="_blank" rel="noopener noreferrer" 
-                    style="color: #2563eb; text-decoration: underline; font-weight: 600; cursor: pointer; 
+                    style="color: #0b57e8; text-decoration: underline; font-weight: 600; cursor: pointer; 
                            transition: all 0.3s; display: inline-block; padding: 2px 6px; border-radius: 6px;"
-                    onmouseover="this.style.color='#1d4ed8'; this.style.background='rgba(37,99,235,0.1)';"
-                    onmouseout="this.style.color='#2563eb'; this.style.background='transparent';"
+                    onmouseover="this.style.color='#0a43bd'; this.style.background='rgba(37,99,235,0.1)';"
+                    onmouseout="this.style.color='#0b57e8'; this.style.background='transparent';"
                     onclick="event.stopPropagation(); window.open('${cleanUrl}', '_blank');">
                     ${icon} ${cleanUrl}
                    </a>`;
@@ -9315,11 +9390,11 @@ function getQuestionBank() {
         //  5. أسئلة الشركة (100+ سؤال - الأكثر شمولاً)
         // ============================================================
         {
-            keywords: ["الشركه", "الشركة", "ما هي الشركة", "ايه هي الشركة", "شنو الشركة", "ايش الشركة", "عرفني على الشركة", "عايز اعرف الشركة", "اريد معرفة الشركة", "شركة ايه", "شركة ايش", "الشركة دي", "عرفني بالشركة", "شركة تكنو", "تكنو شيرك", "شركة التكنولوجيا", "الشركة بتاعتكم", "شركتكم", "ما الشركة", "ما هي شركتكم", "من انتم", "من تكونون", "الشركة اللي انتو فيها", "شركتكم ايه", "تعريف الشركة", "شركة تكنو شيرك", "من هي الشركة", "من انتم", "من تكونون", "عرفني بنفسك", "عرفني بشركتك", "شركتك ايه", "شركتك", "شركتكم", "الشركة بتاعتك"],
-            answer: `🏢 *شركة TecnoShark*
+            keywords: ["الشركه", "الشركة", "ما هي الشركة", "ايه هي الشركة", "شنو الشركة", "ايش الشركة", "عرفني على الشركة", "عايز اعرف الشركة", "اريد معرفة الشركة", "شركة ايه", "شركة ايش", "الشركة دي", "عرفني بالشركة", "شركة تكنو", "CITY TECH", "شركة التكنولوجيا", "الشركة بتاعتكم", "شركتكم", "ما الشركة", "ما هي شركتكم", "من انتم", "من تكونون", "الشركة اللي انتو فيها", "شركتكم ايه", "تعريف الشركة", "شركة CITY TECH", "من هي الشركة", "من انتم", "من تكونون", "عرفني بنفسك", "عرفني بشركتك", "شركتك ايه", "شركتك", "شركتكم", "الشركة بتاعتك"],
+            answer: `🏢 *شركة CITY TECH*
 
 📌 *من نحن؟*
-شركة TecnoShark هي شركة رائدة في مجال البرمجيات والحلول الرقمية، تأسست لتقديم خدمات متكاملة في تصميم وتطوير المواقع والتطبيقات والأنظمة.
+شركة CITY TECH هي شركة رائدة في مجال البرمجيات والحلول الرقمية، تأسست لتقديم خدمات متكاملة في تصميم وتطوير المواقع والتطبيقات والأنظمة.
 
 📍 *مقر الشركة:* مصر
 📅 *سنة التأسيس:* 2023
@@ -9335,8 +9410,8 @@ function getQuestionBank() {
         //  6. مميزات الشركة (50+ سؤال)
         // ============================================================
         {
-            keywords: ["مميزات الشركه", "مميزات الشركة", "امتيازات الشركة", "خصائص الشركة", "مزايا الشركة", "إمكانيات الشركة", "مميزات تكنو", "مميزات تكنو شيرك", "ايه مميزاتكم", "شنو مميزاتكم", "ايش مميزاتكم", "عندكم ايه مميزات", "مميزات شركتكم", "ما هي مميزات الشركة", "مميزات تقدمونها", "ما الذي تقدمونه", "عندكم ايه", "ايه اللي يميزكم", "شنو اللي يميزكم", "ايش اللي يميزكم", "ليكم ايه", "ما الذي يجعل شركتكم مميزة", "ايه اللي يخليكم مختلفين", "لماذا نختاركم", "ليش نختاركم", "لينا نختاركم", "عندكم مميزات ايه", "مميزات شركتكم ايه", "امتيازاتكم ايه", "خصائصكم ايه"],
-            answer: `✨ *مميزات شركة TecnoShark:*
+            keywords: ["مميزات الشركه", "مميزات الشركة", "امتيازات الشركة", "خصائص الشركة", "مزايا الشركة", "إمكانيات الشركة", "مميزات تكنو", "مميزات CITY TECH", "ايه مميزاتكم", "شنو مميزاتكم", "ايش مميزاتكم", "عندكم ايه مميزات", "مميزات شركتكم", "ما هي مميزات الشركة", "مميزات تقدمونها", "ما الذي تقدمونه", "عندكم ايه", "ايه اللي يميزكم", "شنو اللي يميزكم", "ايش اللي يميزكم", "ليكم ايه", "ما الذي يجعل شركتكم مميزة", "ايه اللي يخليكم مختلفين", "لماذا نختاركم", "ليش نختاركم", "لينا نختاركم", "عندكم مميزات ايه", "مميزات شركتكم ايه", "امتيازاتكم ايه", "خصائصكم ايه"],
+            answer: `✨ *مميزات شركة CITY TECH:*
 
 ✅ *خبرة طويلة:* أكثر من 4 سنوات في مجال البرمجيات.
 ✅ *فريق محترف:* 25+ من الخبراء والمطورين.
@@ -9357,8 +9432,8 @@ function getQuestionBank() {
         //  7. تاريخ الشركة (40+ سؤال)
         // ============================================================
         {
-            keywords: ["تأسيس", "متى", "تاريخ", "بدايه", "انشأ", "تأسست", "تاريخ التأسيس", "سنة التأسيس", "امتى", "منذ متى", "متى تأسست", "في سنة", "سنة كام", "تأسيس الشركة", "تاريخ الشركة", "بداية الشركة", "انشاء الشركة", "منذ متى وانتم", "امتى بداتوا", "منذ متى الشركة", "تأسست امتى", "بدأت امتى", "سنة التأسيس كام", "تأسيس تكنو", "تأسيس تكنو شيرك", "متى تأسست تكنو", "منذ كم سنة", "كم سنة", "عندكم كم سنة", "خبرة كم سنة"],
-            answer: "📅 تأسست شركة TecnoShark في عام 2023. منذ التأسيس ونحن نقدم حلولاً برمجية مبتكرة وعالية الجودة، ونعمل على تطوير أنفسنا باستمرار."
+            keywords: ["تأسيس", "متى", "تاريخ", "بدايه", "انشأ", "تأسست", "تاريخ التأسيس", "سنة التأسيس", "امتى", "منذ متى", "متى تأسست", "في سنة", "سنة كام", "تأسيس الشركة", "تاريخ الشركة", "بداية الشركة", "انشاء الشركة", "منذ متى وانتم", "امتى بداتوا", "منذ متى الشركة", "تأسست امتى", "بدأت امتى", "سنة التأسيس كام", "تأسيس تكنو", "تأسيس CITY TECH", "متى تأسست تكنو", "منذ كم سنة", "كم سنة", "عندكم كم سنة", "خبرة كم سنة"],
+            answer: "📅 تأسست شركة CITY TECH في عام 2023. منذ التأسيس ونحن نقدم حلولاً برمجية مبتكرة وعالية الجودة، ونعمل على تطوير أنفسنا باستمرار."
         },
 
         // ============================================================
@@ -9366,7 +9441,7 @@ function getQuestionBank() {
         // ============================================================
         {
             keywords: ["رؤيه", "رساله", "هدف", "اهداف", "قيم", "رؤية", "رسالة", "الرؤية", "الرسالة", "أهداف", "القيم", "رؤية الشركة", "رسالة الشركة", "أهداف الشركة", "قيم الشركة", "ايه رؤيتكم", "ايه رسالتكم", "شنو رؤيتكم", "ايش اهدافكم", "اهدافكم ايه", "رؤيتكم ايه", "رسالتكم ايه", "قيمكم ايه", "الهدف من الشركة", "ليه الشركة", "عشان ايه الشركة", "غرض الشركة", "رسالة الشركة ايه", "رؤية تكنو", "رسالة تكنو"],
-            answer: `🎯 *رؤية ورسالة TecnoShark:*
+            answer: `🎯 *رؤية ورسالة CITY TECH:*
 
 📌 *الرؤية:* أن نكون الشريك الموثوق والرائد في مجال البرمجيات والحلول الرقمية في المنطقة العربية.
 
@@ -9386,7 +9461,7 @@ function getQuestionBank() {
         // ============================================================
         {
             keywords: ["انجازات", "جوائز", "تكريم", "شهادات", "نجاحات", "إنجازات", "إنجازات الشركة", "جوائز الشركة", "تكريم الشركة", "شهادات الشركة", "نجاحات الشركة", "عندكم جوائز", "عندكم انجازات", "حصلتم على جوائز", "حصلتم على شهادات", "ما هي انجازاتكم", "شنو انجازاتكم", "انجازاتكم ايه", "جوائزكم ايه", "عندكم ايه انجازات", "حققتم ايه", "نجحتم في ايه", "عندكم ايه نجاحات", "كم مشروع", "كم عميل", "عدد المشاريع", "عدد العملاء"],
-            answer: `🏆 *إنجازات TecnoShark:*
+            answer: `🏆 *إنجازات CITY TECH:*
 
 ✅ أكثر من 300 مشروع منجز
 ✅ أكثر من 150 عميل سعيد
@@ -9434,7 +9509,7 @@ function getQuestionBank() {
         // ============================================================
         {
             keywords: ["خدمات", "الخدمات", "شو تقدمون", "ايش تقدمون", "شنو تقدمون", "خدمات الشركة", "خدماتكم", "خدمات تكنو", "ماذا تقدمون", "ايه الخدمات", "الخدمات المتاحة", "خدمات متاحة", "عندكم خدمات", "ما هي خدماتكم", "شنو خدماتكم", "خدماتكم ايه", "بتقدموا ايه", "تقدمون ايه", "عندكم ايه خدمات", "نوع الخدمات", "انواع الخدمات", "خدمات تقدمونها", "ماذا تفعلون", "بتعملوا ايه", "شغلكم ايه", "تخصصكم ايه"],
-            answer: `💼 *خدمات TecnoShark المتكاملة:*
+            answer: `💼 *خدمات CITY TECH المتكاملة:*
 
 ✅ *تطوير المواقع:* تصميم وتطوير مواقع احترافية متجاوبة مع جميع الأجهزة.
 ✅ *تطبيقات الجوال:* تطبيقات Android و iOS عالية الأداء وسهلة الاستخدام.
@@ -9454,7 +9529,7 @@ function getQuestionBank() {
         // ============================================================
         {
             keywords: ["اتصل بنا", "التواصل", "الدعم الفني", "رقم الدعم", "ارقام", "تليفون", "واتساب", "ارقام التواصل", "دعم", "دعم فني", "تواصل", "كيف اتواصل", "ارقام الشركة", "تليفون الشركة", "ارقام تكنو", "ارقام شركة تكنو", "رقم الشركة", "رقم تليفون الشركة", "موبايل الشركة", "جوال الشركة", "ارقام الهاتف", "ارقام الموبايل", "ارقام الجوال", "واتساب الشركة", "فيسبوك الشركة", "تيك توك الشركة", "بريد الشركة", "ايميل الشركة", "كيف اكلمكم", "ازاي اتواصل معاكم", "عايز اتواصل معاكم", "اريد الاتصال", "اريد التحدث معكم"],
-            answer: `📞 *طرق التواصل مع TecnoShark:*
+            answer: `📞 *طرق التواصل مع CITY TECH:*
 
 📱 *أرقام الهواتف:*
    • 01144100018 (محمد عماد - CEO)
@@ -9468,7 +9543,7 @@ function getQuestionBank() {
    https://tecno-shark.vercel.app/
 
 💬 *وسائل التواصل الاجتماعي:*
-   • واتساب: https://wa.me/201035636654
+   • واتساب: https://wa.me/201144100018
    • فيسبوك: https://www.facebook.com/share/18oMJ3PRYG/
    • تيك توك: https://www.tiktok.com/@tecno.shark47
 
@@ -9483,7 +9558,7 @@ function getQuestionBank() {
             answer: `👕 *مميزات متجر نبض (الملابس والهوديز):*
 
 ✨ *تصميم عصري وجذاب:* واجهة مستخدم مصممة بأحدث معايير الـ UI/UX لتوفير تجربة تسوق سلسة وممتعة.
-👨‍💻 *فريق تطوير محترف:* تم بناء المتجر بواسطة فريق من المطورين الخبراء في TecnoShark.
+👨‍💻 *فريق تطوير محترف:* تم بناء المتجر بواسطة فريق من المطورين الخبراء في CITY TECH.
 📱 *تجربة مستخدم مميزة:* سهولة في التصفح والبحث، مع نظام دفع آمن وسريع.
 🛍️ *منتجات حصرية:* تشكيلة واسعة من الهوديز والملابس ذات الجودة العالية.
 🚚 *شحن وتوصيل سريع:* نظام متكامل لإدارة الطلبات والتوصيل.
@@ -9530,7 +9605,7 @@ function getQuestionBank() {
         // ============================================================
         {
             keywords: ["المواقع", "قائمة المواقع", "ما هي المواقع", "المواقع المتاحة", "عرض المواقع", "مشاريعنا", "أعمالنا", "مواقع صممناها", "مواقع قمت بتصميمها", "المواقع التي عندكم", "عندكم مواقع ايه", "مواقع ايه", "مواقع الشركة", "مواقع تكنو", "المواقع اللي صممناها", "مواقع طورناها"],
-            answer: `🌐 *قائمة المواقع التي تم تصميمها بواسطة TecnoShark:*
+            answer: `🌐 *قائمة المواقع التي تم تصميمها بواسطة CITY TECH:*
 
 📌 *1. منصة Imtihan - الامتحانات الإلكترونية*
    🔗 https://imtihan-eight.vercel.app/
@@ -9601,8 +9676,8 @@ function getQuestionBank() {
         //  16. قائمة البرامج (20+ سؤال)
         // ============================================================
         {
-            keywords: ["البرامج", "قائمه البرامج", "قائمة البرامج", "عندكم برامج ايه", "برامج تكنو", "برامج الشركة", "البرامج المتاحة", "ما هي البرامج", "ايش البرامج", "شنو البرامج", "عندك برامج", "برامجكم", "عندكم ايه برامج", "برامج ايه", "البرامج اللي عندكم", "برامج تكنو شيرك", "برامجكم ايه"],
-            answer: `📋 *برامج TecnoShark المتاحة:*
+            keywords: ["البرامج", "قائمه البرامج", "قائمة البرامج", "عندكم برامج ايه", "برامج تكنو", "برامج الشركة", "البرامج المتاحة", "ما هي البرامج", "ايش البرامج", "شنو البرامج", "عندك برامج", "برامجكم", "عندكم ايه برامج", "برامج ايه", "البرامج اللي عندكم", "برامج CITY TECH", "برامجكم ايه"],
+            answer: `📋 *برامج CITY TECH المتاحة:*
 
 1. 🛒 *TS POS* - نظام نقاط البيع
 2. 📚 *TS Attend Pro* - نظام الحضور والغياب
@@ -9680,19 +9755,19 @@ function getQuestionBank() {
         // ============================================================
         {
             keywords: ["شعار", "logo", "هوية", "علامة تجارية", "براند", "brand", "شعار الشركة", "هوية الشركة", "شعار تكنو", "لوجو"],
-            answer: `🦈 *شعار شركة TecnoShark*
+            answer: `🔷 *شعار شركة CITY TECH*
 
-شعار الشركة هو قرش (Shark) يرمز إلى:
-• القوة والسرعة في تقديم الحلول
-• الذكاء والحنكة في التعامل مع التحديات التقنية
-• الريادة والتفوق في مجال البرمجيات
+شعار الشركة دائرة زرقاء تحتوي على حرفي CT بتصميم عصري يرمز إلى:
+• التقنية والسرعة في تقديم الحلول
+• الدقة والاحترافية في البرمجة
+• الابتكار والتطوير المستمر
 
-🔵 الألوان الأساسية: الأزرق والأبيض، تعبر عن الثقة والاحترافية.`
+🔵 الألوان الأساسية: الأزرق الملكي والكحلي والسماوي، تعبر عن الثقة والاحترافية.`
         },
 
         {
             keywords: ["عدد العملاء", "عملاء", "زبائن", "كم عميل", "العملاء", "عملاء الشركة", "كم زبون", "عدد الزبائن", "كم عميل عندكم", "عدد العملاء عندكم"],
-            answer: `👥 *عملاء TecnoShark*
+            answer: `👥 *عملاء CITY TECH*
 
 📌 *عدد العملاء:* أكثر من 150 عميل سعيد
 📌 *نوع العملاء:*
@@ -9707,7 +9782,7 @@ function getQuestionBank() {
 
         {
             keywords: ["المشاريع", "عدد المشاريع", "انجازات", "مشاريع منجزة", "كم مشروع", "عدد المشاريع المنجزة", "مشاريع الشركة", "كم مشروع عملتم", "عدد المشاريع عندكم"],
-            answer: `📊 *إنجازات TecnoShark*
+            answer: `📊 *إنجازات CITY TECH*
 
 📌 *عدد المشاريع المنجزة:* أكثر من 300 مشروع
 📌 *نوع المشاريع:*
@@ -9722,7 +9797,7 @@ function getQuestionBank() {
 
         {
             keywords: ["مجالات العمل", "مجالات", "تخصصات", "فيما تعملون", "نشاطات", "مجالات الشركة", "تخصصات الشركة", "مجالات عملكم", "شغلكم ايه"],
-            answer: `🔧 *مجالات عمل TecnoShark*
+            answer: `🔧 *مجالات عمل CITY TECH*
 
 ✅ *تطوير البرمجيات:* تصميم وتطوير أنظمة مخصصة حسب احتياج العميل.
 ✅ *الذكاء الاصطناعي:* حلول تعتمد على AI لتحسين الأداء.
@@ -9734,7 +9809,7 @@ function getQuestionBank() {
 
         {
             keywords: ["التقنيات", "التكنولوجيا", "لغات البرمجة", "أدوات", "tech stack", "تقنيات الشركة", "لغات البرمجة المستخدمة", "التقنيات المستخدمة", "بيئة العمل"],
-            answer: `💻 *التقنيات التي نستخدمها في TecnoShark*
+            answer: `💻 *التقنيات التي نستخدمها في CITY TECH*
 
 ✅ *لغات البرمجة:*
    • JavaScript / TypeScript
@@ -9799,7 +9874,7 @@ function getQuestionBank() {
         // ============================================================
         {
             keywords: ["فريق العمل", "الموظفين", "العاملين", "فريق تكنو", "عدد الموظفين", "المطورين", "المهندسين", "فريق المطورين", "فريق البرمجة", "كم مطور", "كم موظف", "فريق العمل عندكم"],
-            answer: `👥 *فريق عمل TecnoShark*
+            answer: `👥 *فريق عمل CITY TECH*
 
 📌 *عدد الموظفين:* أكثر من 25 خبيراً
 📌 *التخصصات:*
@@ -9818,7 +9893,7 @@ function getQuestionBank() {
         // ============================================================
         {
             keywords: ["ضمان", "جودة", "ضمان الجودة", "quality", "الضمان", "ضمان المنتجات", "ضمان البرامج", "جودة البرامج", "ضمان تكنو"],
-            answer: `🛡️ *ضمان الجودة في TecnoShark*
+            answer: `🛡️ *ضمان الجودة في CITY TECH*
 
 ✅ *نقدم ضماناً على جميع خدماتنا:*
    • ضمان سنة على جميع البرامج والأنظمة
@@ -10271,7 +10346,7 @@ async function loadTicketChatData(ticketId) {
         
         // ✅ إذا كانت التذكرة جديدة والبوت مفعل، أرسل رسالة ترحيب
         if (ticket.botActive !== false && ticket.botStep === 0) {
-            await sendBotMessage(ticketId, '👋 أهلاً بك في دعم TecnoShark!');
+            await sendBotMessage(ticketId, '👋 أهلاً بك في دعم CITY TECH!');
             await new Promise(resolve => setTimeout(resolve, 500));
             await sendBotMessage(ticketId, '💬 أنا هنا لمساعدتك. اسألني أي شيء عن النظام.');
             await new Promise(resolve => setTimeout(resolve, 500));
@@ -10440,7 +10515,7 @@ async function loadTicketMessages(ticketId) {
             html += `<div class="mb-3 ${isSelf ? 'text-right' : ''}">
                 <div class="inline-block ${bgColor} rounded-2xl p-3 max-w-[85%] ${isSelf ? 'rounded-br-none' : 'rounded-bl-none'}">
                     <div class="text-xs font-bold ${textColor}">${senderName}</div>
-                    <div class="text-sm" style="white-space: pre-wrap; word-break: break-word;">${messageText}</div>
+                    <div class="text-sm ct-msg" data-no-i18n dir="auto" style="word-break: break-word;">${messageText}</div>
                     <div class="text-xs text-gray-400 mt-1">${time}</div>
                 </div>
             </div>`;
@@ -10498,10 +10573,10 @@ function formatMessageWithLinks(text) {
         
         // إنشاء الرابط القابل للنقر
         return `<a href="${cleanUrl}" target="_blank" rel="noopener noreferrer" 
-                style="color: #2563eb; text-decoration: underline; word-break: break-all; 
+                style="color: #0b57e8; text-decoration: underline; word-break: break-all; 
                        cursor: pointer; font-weight: 500; transition: color 0.2s;"
-                onmouseover="this.style.color='#1d4ed8'; this.style.textDecoration='underline';"
-                onmouseout="this.style.color='#2563eb'; this.style.textDecoration='underline';"
+                onmouseover="this.style.color='#0a43bd'; this.style.textDecoration='underline';"
+                onmouseout="this.style.color='#0b57e8'; this.style.textDecoration='underline';"
                 title="اضغط لفتح الرابط">${icon} ${cleanUrl}</a>${trailingPunctuation}`;
     });
     
@@ -10510,7 +10585,7 @@ function formatMessageWithLinks(text) {
         const url = match.trim();
         const fullUrl = 'https://' + url;
         return ` <a href="${fullUrl}" target="_blank" rel="noopener noreferrer" 
-                style="color: #2563eb; text-decoration: underline; word-break: break-all; 
+                style="color: #0b57e8; text-decoration: underline; word-break: break-all; 
                        cursor: pointer; font-weight: 500;"
                 title="اضغط لفتح الرابط">🔗 ${url}</a>`;
     });
@@ -10738,7 +10813,7 @@ function showModernRatingModal(ticketId) {
         1: { text: 'سيء جداً', emoji: '😞', color: '#ef4444' },
         2: { text: 'سيء', emoji: '😕', color: '#f97316' },
         3: { text: 'مقبول', emoji: '😐', color: '#f59e0b' },
-        4: { text: 'جيد', emoji: '😊', color: '#3b82f6' },
+        4: { text: 'جيد', emoji: '😊', color: '#1e7bff' },
         5: { text: 'ممتاز', emoji: '🌟', color: '#10b981' }
     };
     
@@ -10747,7 +10822,7 @@ function showModernRatingModal(ticketId) {
             <div class="modal" style="max-width: 500px; width: 95%; text-align: center; padding: 35px 30px; border-radius: 24px; background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%); box-shadow: 0 20px 60px rgba(0,0,0,0.3); animation: slideUp 0.4s ease; position: relative; overflow: hidden;">
                 
                 <!-- شريط زخرفي في الأعلى -->
-                <div style="position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #4f46e5, #7c3aed, #4f46e5); background-size: 200% 100%; animation: shimmer 2s infinite;"></div>
+                <div style="position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #1745b8, #7c3aed, #1745b8); background-size: 200% 100%; animation: shimmer 2s infinite;"></div>
                 
                 <!-- أيقونة التقييم -->
                 <div style="margin-bottom: 20px; margin-top: 10px;">
@@ -10785,18 +10860,18 @@ function showModernRatingModal(ticketId) {
                 <!-- ملاحظات -->
                 <div class="form-group" style="text-align: right; margin-bottom: 20px;">
                     <label style="font-weight: 600; color: #1e293b; font-size: 14px; display: block; margin-bottom: 8px;">
-                        <i class="fas fa-pencil-alt" style="color: #4f46e5;"></i> 
+                        <i class="fas fa-pencil-alt" style="color: #1745b8;"></i> 
                         ملاحظات إضافية (اختياري)
                     </label>
                     <textarea id="modernRatingFeedback" class="form-control" rows="3" 
                               placeholder="اكتب أي ملاحظات أو اقتراحات لتحسين الخدمة..."
                               style="resize: vertical; min-height: 80px; border-radius: 12px; border: 2px solid #e2e8f0; padding: 12px; font-size: 14px; transition: all 0.3s;"
-                              onfocus="this.style.borderColor='#4f46e5'; this.style.boxShadow='0 0 0 3px rgba(79,70,229,0.15)'"
+                              onfocus="this.style.borderColor='#1745b8'; this.style.boxShadow='0 0 0 3px rgba(79,70,229,0.15)'"
                               onblur="this.style.borderColor='#e2e8f0'; this.style.boxShadow='none'"></textarea>
                 </div>
                 
                 <!-- ✅ زر الإرسال فقط (بدون تخطي) -->
-                <button id="submitModernRatingBtn" class="btn" style="width: 100%; background: linear-gradient(135deg, #4f46e5, #7c3aed); padding: 14px; font-size: 16px; font-weight: 700; border-radius: 14px; box-shadow: 0 4px 20px rgba(79,70,229,0.3); transition: all 0.3s;" disabled>
+                <button id="submitModernRatingBtn" class="btn" style="width: 100%; background: linear-gradient(135deg, #1745b8, #7c3aed); padding: 14px; font-size: 16px; font-weight: 700; border-radius: 14px; box-shadow: 0 4px 20px rgba(79,70,229,0.3); transition: all 0.3s;" disabled>
                     <i class="fas fa-paper-plane"></i> إرسال التقييم
                 </button>
                 
@@ -12049,7 +12124,7 @@ async function handleBotResponse(ticketId, userMessage) {
         // ============================================================
         //  ✅ 9. أسئلة عن الشركة (مباشرة)
         // ============================================================
-        const companyKeywords = ['الشركه', 'الشركة', 'من نحن', 'تعريف', 'معلومات', 'عن الشركة', 'شركة تكنو', 'تكنو شيرك'];
+        const companyKeywords = ['الشركه', 'الشركة', 'من نحن', 'تعريف', 'معلومات', 'عن الشركة', 'شركة تكنو', 'CITY TECH'];
         if (companyKeywords.some(kw => message.includes(kw))) {
             const companyAnswer = getCompanyAnswer();
             await sendBotMessage(ticketId, companyAnswer);
@@ -12435,7 +12510,7 @@ async function handleBotResponse(ticketId, userMessage) {
 // ============================================================
 
 async function getSitesListAnswer() {
-    return `🌐 *قائمة المواقع التي تم تصميمها بواسطة Tecno Shark:*
+    return `🌐 *قائمة المواقع التي تم تصميمها بواسطة CITY TECH:*
 
 📌 *1. منصة Imtihan - الامتحانات الإلكترونية*
    🔗 https://imtihan-eight.vercel.app/
@@ -12460,7 +12535,7 @@ async function getSitesListAnswer() {
 // ============================================================
 
 function getCreateSiteAnswer() {
-    return `🌐 *كيف تنشئ موقعاً إلكترونياً مع Tecno Shark؟*
+    return `🌐 *كيف تنشئ موقعاً إلكترونياً مع CITY TECH؟*
 
 📌 *الخطوات بسيطة:*
 
@@ -16479,7 +16554,7 @@ function showRatingModal(ticketId) {
                     </div>
                     
                     <!-- زر الإرسال -->
-                    <button id="submitRatingBtn" class="btn" style="width: 100%; background: linear-gradient(135deg, #4f46e5, #7c3aed); padding: 12px; font-size: 16px;" disabled>
+                    <button id="submitRatingBtn" class="btn" style="width: 100%; background: linear-gradient(135deg, #1745b8, #7c3aed); padding: 12px; font-size: 16px;" disabled>
                         <i class="fas fa-paper-plane"></i> إرسال التقييم
                     </button>
                 </div>
@@ -16514,7 +16589,7 @@ function showRatingModal(ticketId) {
             5: '🌟 ممتاز'
         };
         document.getElementById('ratingText').textContent = ratingTexts[value] || 'اختر عدد النجوم';
-        document.getElementById('ratingText').style.color = '#4f46e5';
+        document.getElementById('ratingText').style.color = '#1745b8';
         document.getElementById('ratingText').style.fontWeight = 'bold';
         
         // تفعيل زر الإرسال
@@ -16625,7 +16700,7 @@ function openAddProgramModal() {
     if (modal) {
         // ✅ إعادة تعيين النموذج
         const nameInput = document.getElementById('programName');
-        if (nameInput) nameInput.value = '';
+        if (nameInput) nameInput.value = ''; clearTrialFields();
         
         // ✅ إعادة تعيين زر الحفظ
         const form = document.getElementById('addProgramForm');
@@ -16774,7 +16849,7 @@ function closeAddProgramModal(event) {
     
     // ✅ تفريغ الحقول
     const nameInput = document.getElementById('programName');
-    if (nameInput) nameInput.value = '';
+    if (nameInput) nameInput.value = ''; clearTrialFields();
 }
 
 
@@ -16833,6 +16908,7 @@ async function saveProgram(event) {
         price: price,
         priceType: priceType,
         priceDetails: priceDetails,
+            ...getTrialFields(),
         createdAt: new Date().toISOString(),
         createdBy: currentUser?.uid || 'admin',
         autoGenerated: true,
@@ -16852,7 +16928,7 @@ async function saveProgram(event) {
         loadProgramsSelect();
         
         // ✅ إعادة تعيين الحقول
-        if (nameInput) nameInput.value = '';
+        if (nameInput) nameInput.value = ''; clearTrialFields();
         if (priceInput) priceInput.value = '';
         if (priceDetailsText) priceDetailsText.value = '';
         
@@ -16950,6 +17026,7 @@ async function editProgram(programId) {
         
         const priceDetailsText = document.getElementById('programPriceDetails');
         if (priceDetailsText) priceDetailsText.value = program.priceDetails || '';
+        fillTrialFields(program);
         
         // ✅ تغيير العنوان
         const title = document.querySelector('#addProgramModal .modal-title');
@@ -17028,6 +17105,7 @@ async function updateProgram(programId) {
             price: price,
             priceType: priceType,
             priceDetails: priceDetails,
+            ...getTrialFields(),
             updatedAt: new Date().toISOString(),
             updatedBy: currentUser?.uid || 'admin'
         };
@@ -17101,7 +17179,7 @@ async function loadAdminPrograms() {
                     <div>
                         <div class="font-bold text-gray-800 text-lg">${program.name}</div>
                         <div class="text-sm text-gray-500">
-                            <span class="font-bold ${priceColor}">💰 ${priceText}</span>
+                            <span class="font-bold ${priceColor}">💰 ${priceText}</span>${(program.trialLink || program.trialUsername) ? '<span class="ct-trial-badge">🎁 تجربة مجانية</span>' : ''}
                             ${program.priceDetails ? `<span class="mx-2">|</span><span class="text-xs text-gray-400">${program.priceDetails}</span>` : ''}
                         </div>
                         <div class="text-xs text-gray-400 mt-1">
@@ -18173,7 +18251,7 @@ function cleanOldAudioData() {
                     try {
                         const emailParams = {
                             to_email: to,
-                            subject: subject || 'رسالة جديدة من TecnoShark',
+                            subject: subject || 'رسالة جديدة من CITY TECH',
                             message: body,
                             from_name: currentUser.name || currentUser.username,
                             from_email: currentUser.email || currentUser.username,
@@ -18499,15 +18577,15 @@ function showWaitingScreen(meetingId, userName) {
             <div style="font-size: 60px; margin-bottom: 20px;">⏳</div>
             <h2 style="color: #fff; font-size: 24px; margin-bottom: 10px;">في انتظار الموافقة</h2>
             <p style="color: rgba(255,255,255,0.7); font-size: 16px; margin-bottom: 20px;">
-                مرحباً <strong style="color: #60a5fa;">${userName}</strong>
+                مرحباً <strong style="color: #3d97ff;">${userName}</strong>
             </p>
             <p style="color: rgba(255,255,255,0.5); font-size: 14px; margin-bottom: 30px;">
                 ينتظر منشئ الاجتماع الموافقة على دخولك
             </p>
             <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 30px;">
-                <div style="width: 12px; height: 12px; background: #60a5fa; border-radius: 50%; animation: waitingPulse 1.5s ease-in-out infinite;"></div>
-                <div style="width: 12px; height: 12px; background: #60a5fa; border-radius: 50%; animation: waitingPulse 1.5s ease-in-out 0.3s infinite;"></div>
-                <div style="width: 12px; height: 12px; background: #60a5fa; border-radius: 50%; animation: waitingPulse 1.5s ease-in-out 0.6s infinite;"></div>
+                <div style="width: 12px; height: 12px; background: #3d97ff; border-radius: 50%; animation: waitingPulse 1.5s ease-in-out infinite;"></div>
+                <div style="width: 12px; height: 12px; background: #3d97ff; border-radius: 50%; animation: waitingPulse 1.5s ease-in-out 0.3s infinite;"></div>
+                <div style="width: 12px; height: 12px; background: #3d97ff; border-radius: 50%; animation: waitingPulse 1.5s ease-in-out 0.6s infinite;"></div>
             </div>
             <button onclick="cancelJoinRequest('${meetingId}')" style="
                 background: rgba(255,255,255,0.1);
@@ -18637,7 +18715,7 @@ function showJoinRequestNotification(meetingId, userId, userName) {
         
         notification.innerHTML = `
             <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
-                <div style="width: 40px; height: 40px; border-radius: 50%; background: #2563eb; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: bold;">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: #0b57e8; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: bold;">
                     ${(userName || 'U').charAt(0).toUpperCase()}
                 </div>
                 <div style="flex: 1;">
@@ -19357,7 +19435,7 @@ function showGuestNameModal(meetingId) {
     modal.innerHTML = `
         <div class="bg-white rounded-3xl p-8 max-w-md w-full mx-4 shadow-2xl" onclick="event.stopPropagation()">
             <div class="text-center mb-6">
-                <img src="https://i.ibb.co/Fk4jw8pR/4840e6da-a9c5-4858-a78d-8ceb60d1eaaa.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
+                <img src="city.png" alt="Logo" class="w-20 h-20 mx-auto mb-3 rounded-full shadow-md">
                 <h2 class="text-2xl font-bold text-gray-800">👋 مرحباً بك</h2>
                 <p class="text-gray-500 text-sm">أنت على وشك الانضمام إلى الاجتماع</p>
                 <p class="text-gray-400 text-xs mt-1">الرجاء إدخال اسمك للمتابعة</p>
@@ -19547,7 +19625,7 @@ function createParticipantCard(participant, uid, index) {
     
     // ألوان مميزة لكل مشارك
     const colors = [
-        { bg: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', avatar: '#764ba2' },
+        { bg: 'linear-gradient(135deg, #1e7bff 0%, #0a2468 100%)', avatar: '#0a2468' },
         { bg: 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)', avatar: '#f5576c' },
         { bg: 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)', avatar: '#4facfe' },
         { bg: 'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)', avatar: '#43e97b' },
@@ -19611,7 +19689,7 @@ function createMiniParticipantCard(participant, uid, index) {
     const isLocal = uid === currentUser?.uid;
     
     // ألوان مميزة
-    const colors = ['#667eea', '#f5576c', '#4facfe', '#43e97b', '#fa709a', '#a18cd1', '#fccb90', '#d57eeb'];
+    const colors = ['#1e7bff', '#f5576c', '#4facfe', '#43e97b', '#fa709a', '#a18cd1', '#fccb90', '#d57eeb'];
     const color = colors[index % colors.length];
     
     const micEnabled = participant.micEnabled !== false;
@@ -19701,7 +19779,7 @@ function addHostControls(row) {
     hostBtn.style.cssText = `
         background: rgba(59,130,246,0.2);
         border: 1px solid rgba(59,130,246,0.3);
-        color: #60a5fa;
+        color: #3d97ff;
         padding: 4px 10px;
         border-radius: 12px;
         cursor: pointer;
@@ -19843,7 +19921,7 @@ function updateHeaderParticipantsInfo(participants) {
     
     const names = Object.keys(participants || {});
     const count = names.length;
-    const colors = ['#667eea', '#f5576c', '#4facfe', '#43e97b', '#fa709a', '#a18cd1'];
+    const colors = ['#1e7bff', '#f5576c', '#4facfe', '#43e97b', '#fa709a', '#a18cd1'];
     
     let html = `<span>${count} مشارك</span>`;
     html += `<div class="avatar-group">`;
@@ -19891,11 +19969,11 @@ function showAppInstallPrompt(storeLink) {
             <div style="font-size: 32px;">📱</div>
             <div>
                 <div style="font-weight: bold; font-size: 16px;">هل تريد تجربة أفضل؟</div>
-                <div style="font-size: 12px; color: rgba(255,255,255,0.7);">حمّل تطبيق TecnoShark للحصول على تجربة اجتماعات متكاملة</div>
+                <div style="font-size: 12px; color: rgba(255,255,255,0.7);">حمّل تطبيق CITY TECH للحصول على تجربة اجتماعات متكاملة</div>
             </div>
         </div>
         <div style="display: flex; gap: 10px; justify-content: center;">
-            <a href="${storeLink}" target="_blank" style="background: #3b82f6; color: #fff; padding: 8px 20px; border-radius: 12px; text-decoration: none; font-size: 14px; font-weight: bold; transition: all 0.3s;">
+            <a href="${storeLink}" target="_blank" style="background: #1e7bff; color: #fff; padding: 8px 20px; border-radius: 12px; text-decoration: none; font-size: 14px; font-weight: bold; transition: all 0.3s;">
                 <i class="fas fa-download"></i> تحميل التطبيق
             </a>
             <button onclick="document.getElementById('appInstallBanner').remove()" style="background: rgba(255,255,255,0.1); color: #fff; padding: 8px 16px; border-radius: 12px; border: none; cursor: pointer; font-size: 14px;">
@@ -20234,11 +20312,11 @@ function showAppInstallPrompt(storeLink) {
             <div style="font-size: 32px;">📱</div>
             <div>
                 <div style="font-weight: bold; font-size: 16px;">هل تريد تجربة أفضل؟</div>
-                <div style="font-size: 12px; color: rgba(255,255,255,0.7);">حمّل تطبيق TecnoShark للحصول على تجربة اجتماعات متكاملة</div>
+                <div style="font-size: 12px; color: rgba(255,255,255,0.7);">حمّل تطبيق CITY TECH للحصول على تجربة اجتماعات متكاملة</div>
             </div>
         </div>
         <div style="display: flex; gap: 10px; justify-content: center;">
-            <a href="${storeLink}" target="_blank" style="background: #3b82f6; color: #fff; padding: 8px 20px; border-radius: 12px; text-decoration: none; font-size: 14px; font-weight: bold; transition: all 0.3s;">
+            <a href="${storeLink}" target="_blank" style="background: #1e7bff; color: #fff; padding: 8px 20px; border-radius: 12px; text-decoration: none; font-size: 14px; font-weight: bold; transition: all 0.3s;">
                 <i class="fas fa-download"></i> تحميل التطبيق
             </a>
             <button onclick="document.getElementById('appInstallBanner').remove()" style="background: rgba(255,255,255,0.1); color: #fff; padding: 8px 16px; border-radius: 12px; border: none; cursor: pointer; font-size: 14px;">
@@ -21882,11 +21960,899 @@ function goToMyAccountPage() {
     
 })();
 
-        console.log('✅ تم تحميل TecnoShark بنجاح');
+        console.log('✅ تم تحميل CITY TECH بنجاح');
         console.log('👑 كلمة سر المدير: 01144');
         console.log('📧 يمكنك إرسال رسائل إلى أي بريد إلكتروني');
         console.log('📌 انقر على صورة الشركة 3 مرات ثم على اسم الشركة لتفعيل المدير');
         console.log('🎥 تم تجهيز الكاميرا والمايك ومشاركة الشاشة');
     </script>
+<script>
+/* trial fields helpers for the admin "add program" form */
+function getTrialFields(){
+  const v=id=>((document.getElementById(id)||{}).value||'').trim();
+  return {trialLink:v('programTrialLink'),trialUsername:v('programTrialUser'),trialPassword:v('programTrialPass'),trialNote:v('programTrialNote')};
+}
+function fillTrialFields(p){
+  const s=(id,val)=>{const e=document.getElementById(id);if(e)e.value=val||'';};
+  s('programTrialLink',p.trialLink);s('programTrialUser',p.trialUsername);s('programTrialPass',p.trialPassword);s('programTrialNote',p.trialNote);
+}
+function clearTrialFields(){
+  fillTrialFields({});
+  const s=(id,val)=>{const e=document.getElementById(id);if(e)e.value=val;};
+  s('programPrice','');s('programPriceDetails','');s('programPriceType','monthly');
+}
+
+</script>
+<script>
+/* ===================== CITY TECH — Smart Bot Engine ===================== */
+(function () {
+'use strict';
+const PHONES = '01144100018 - 01126125881';
+const WA = 'https://wa.me/201144100018';
+const FB = 'https://www.facebook.com/share/18oMJ3PRYG/';
+const TT = 'https://www.tiktok.com/@tecno.shark47';
+const T = (ar, en) => ({ ar, en });
+const sv0 = x => x;
+const FU = T('> 💬 محتاج حاجة تانية؟ اكتب سؤالك، أو اكتب «خلاص» لإنهاء المحادثة.',
+             '> 💬 Anything else? Type your question, or type “done” to end the chat.');
+
+/* ---------- conversation helpers ---------- */
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const STATE = {};
+const cleanName = tk => { const n = ((tk && (tk.clientName || tk.userName)) || '').trim().split(/\s+/)[0]; return (!n || /^(مستخدم|زائر|user|guest)$/i.test(n)) ? '' : n; };
+const JOKES = {
+  ar: ['مرة مبرمج مراته قالتله: «هات عيش، ولو لقيت بيض هات 12». رجع ومعاه 12 عيش! قالتله: ليه؟ قالها: «لقيت بيض» 😂',
+       'ليه المبرمجين بيخافوا من الطبيعة؟ عشان فيها كتير Bugs 🐛',
+       'سألوا مبرمج: تحب الشاي ولا القهوة؟ قال: True 😎',
+       'مبرمج بيقول لصاحبه: أنا مبنامش عشان بصلّح الـ Bugs. صاحبه: وبتصحى ليه؟ قاله: عشان أعمل غيرهم! 😅',
+       'الواي فاي قال للراوتر: أنا بحبك. الراوتر رد: ده كلام Signal بس 📶😂',
+       'رحت للدكتور النفسي قلتله: أنا Server وعليا ضغط كبير. قالي: جرّب Restart 🔄',
+       'واحد نسي الباسورد، قالوله افتكر. قال: كنت كاتبها في حتة مهمة… ونسيت الحتة 😂🔑',
+       'ليه المبرمج بيفضّل الدارك مود؟ لأن النور بيجذب الـ Bugs 🌙🐛',
+       'الفرق بين المبرمج وغيره؟ لما تقوله «تعالى بدري» بيفهمها Loop مالوش آخر 🔁'],
+  en: ['Why do programmers prefer dark mode? Because light attracts bugs 🐛',
+       'A SQL query walks into a bar, walks up to two tables and asks: “Can I join you?” 😄',
+       'Why did the developer go broke? He used up all his cache 💸',
+       'There are 10 types of people: those who understand binary and those who do not 😎',
+       'I would tell you a UDP joke, but you might not get it 😂',
+       'My code works… I have no idea why. My code does not work… I have no idea why 🤷']
+};
+let _jk = 0;
+const joke = l => { const a = JOKES[l]; _jk = (_jk + 1 + Math.floor(Math.random() * 3)) % a.length; return a[_jk]; };
+const nameTag = (c, pre) => c.name ? (pre || ' يا ') + c.name : '';
+
+/* ---------- text helpers ---------- */
+function norm(t) {
+  return (t || '').toString().toLowerCase()
+    .replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d))
+    .replace(/[\u064B-\u0652\u0670\u0640\u060C\u061B\u061F\u066A-\u066D\u06D4]/g, '')
+    .replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
+    .replace(/(.)\1{2,}/g, '$1')
+    .replace(/[^\u0600-\u06FFa-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function stem(w) {
+  if (/[\u0600-\u06FF]/.test(w)) {
+    let s = w.replace(/^(وال|بال|كال|فال|لل|ال)(?=.{3,})/, '');
+    if (s === w) s = w.replace(/^[وبلف](?=.{4,})/, '');
+    return s;
+  }
+  return w.length > 3 ? w.replace(/([^s])s$/, '$1') : w;
+}
+const prep = t => norm(t).split(' ').filter(Boolean).map(stem);
+function lev(a, b) {
+  if (Math.abs(a.length - b.length) > 1) return 9;
+  const m = [];
+  for (let i = 0; i <= a.length; i++) { m[i] = [i]; }
+  for (let j = 1; j <= b.length; j++) m[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    m[i][j] = Math.min(m[i - 1][j] + 1, m[i][j - 1] + 1, m[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return m[a.length][b.length];
+}
+const uiLang = () => (localStorage.getItem('ct_lang') === 'en' ? 'en' : 'ar');
+function detectLang(raw) {
+  if (/[\u0600-\u06FF]/.test(raw)) return 'ar';
+  if (/\b(ezay|ezayak|ezayek|izay|3ayez|3ayz|3aiz|ayez|agarab|egarab|tagrib|tagroba|bekam|bkam|sa3r|se3r|barnameg|barameg|ahlan|salam|shokran|mashi|kteer|fein|fen|eh|ya3ni|momken|3andkom)\b/i.test(raw)) return 'ar';
+  if (/\b(the|is|are|how|what|where|when|can|could|do|does|you|your|i|me|my|we|want|need|price|cost|free|trial|try|demo|hello|hi|hey|thanks|thank|please|program|software|app|website|support|contact|help|buy|download|install|offline|online|login|password|username|team|company)\b/i.test(raw)) return 'en';
+  return uiLang();
+}
+
+/* ---------- programs (Firebase, cached) ---------- */
+let _pc = { at: 0, data: [] };
+async function loadPrograms() {
+  if (Date.now() - _pc.at < 30000) return _pc.data;
+  try {
+    const s = await db.ref('programs').once('value');
+    const v = s.val() || {};
+    _pc = { at: Date.now(), data: Object.keys(v).map(id => Object.assign({ id }, v[id])) };
+  } catch (e) { console.warn('programs load failed', e); }
+  return _pc.data;
+}
+const GENERIC = new Set(['برنامج', 'نظام', 'تطبيق', 'program', 'system', 'app', 'software', 'تجربه', 'ال']);
+function findProgram(toks, S, programs) {
+  let best = null, bestScore = 0;
+  programs.forEach(p => {
+    const nt = prep(p.name || '');
+    if (!nt.length) return;
+    const full = ' ' + nt.join(' ') + ' ';
+    let score = 0;
+    if (S.includes(full)) score = 100 + nt.length;
+    else {
+      const core = nt.filter(x => !GENERIC.has(x));
+      if (!core.length) return;
+      let hit = 0;
+      core.forEach(c => { if (toks.some(t => t === c || (c.length >= 4 && lev(t, c) <= 1))) hit++; });
+      const ratio = hit / core.length;
+      if (ratio >= 0.5 && hit > 0) score = ratio * 50 + hit;
+    }
+    if (score > bestScore) { bestScore = score; best = p; }
+  });
+  return best;
+}
+function priceLabel(p, l) {
+  const n = Number(p.price) || 0, ar = l === 'ar';
+  switch (p.priceType) {
+    case 'free': return ar ? 'مجاني 🎁' : 'Free 🎁';
+    case 'monthly': return ar ? `${n} جنيه / شهرياً` : `${n} EGP / month`;
+    case 'yearly': return ar ? `${n} جنيه / سنوياً` : `${n} EGP / year`;
+    case 'permanent': return ar ? `${n} جنيه (دفعة واحدة، مدى الحياة)` : `${n} EGP (one-time, lifetime)`;
+    default: return ar ? 'سعر مخصص — تواصل معنا' : 'Custom price — contact us';
+  }
+}
+const hasTrial = p => !!(p.trialLink || p.trialUsername || p.trialPassword);
+const contact = l => l === 'ar'
+  ? `• 📞 ${PHONES}\n• 💬 واتساب: ${WA}\n• 📘 فيسبوك: ${FB}`
+  : `• 📞 ${PHONES}\n• 💬 WhatsApp: ${WA}\n• 📘 Facebook: ${FB}`;
+
+/* ---------- answers that need data ---------- */
+function trialAnswer(p, l) {
+  const ar = l === 'ar';
+  let a = ar ? `## 🎁 تجربة ${p.name} المجانية\n` : `## 🎁 Free trial: ${p.name}\n`;
+  a += ar ? '• 💻 الأفضل تجربة البرنامج على الكمبيوتر\n' : '• 💻 It is best to try the program on a computer\n';
+  if (p.trialLink) a += (ar ? '• 🔗 رابط التجربة: ' : '• 🔗 Trial link: ') + p.trialLink + '\n';
+  if (p.trialUsername) a += (ar ? '• 👤 اسم المستخدم: ' : '• 👤 Username: ') + p.trialUsername + '\n';
+  if (p.trialPassword) a += (ar ? '• 🔑 كلمة المرور الافتراضية: ' : '• 🔑 Default password: ') + p.trialPassword + '\n';
+  a += ar ? '\n> ℹ️ دي تجربة مجانية. البرنامج بيشتغل أوفلاين، وفي منه نسخة أونلاين كمان.'
+          : '\n> ℹ️ This is a free trial. The program works offline, and an online version is also available.';
+  if (p.trialNote) a += '\n> 📝 ' + p.trialNote;
+  return a;
+}
+async function trialHandler(c) {
+  const l = c.lang, ar = l === 'ar';
+  if (c.program) {
+    if (hasTrial(c.program)) return trialAnswer(c.program, l);
+    return (ar ? `## ⚠️ مفيش تجربة مجانية متاحة لـ ${c.program.name} حالياً\n• تقدر تتواصل معانا ونرتبلك عرض تجريبي:\n`
+               : `## ⚠️ No free trial is available for ${c.program.name} right now\n• Contact us and we will arrange a demo:\n`) + contact(l);
+  }
+  const withTrial = c.programs.filter(hasTrial);
+  if (withTrial.length === 1) { lastProgram[c.ticketId] = withTrial[0].id; return trialAnswer(withTrial[0], l); }
+  if (withTrial.length > 1)
+    return (ar ? '## 🎁 البرامج المتاح لها تجربة مجانية\n' : '## 🎁 Programs with a free trial\n') +
+      withTrial.map(p => `• *${p.name}*`).join('\n') +
+      (ar ? '\n\n> ✍️ اكتب اسم البرنامج اللي عايز تجربه (مثال: «جرب ' + withTrial[0].name + '») وهديك الرابط وبيانات الدخول.'
+          : '\n\n> ✍️ Type the program name you want to try (e.g. “try ' + withTrial[0].name + '”) and I will send the link and login details.');
+  return (ar ? '## 🎁 التجربة المجانية\n• لسه مفيش تجارب مفعّلة على البرامج.\n• تواصل معانا ونرتبلك عرض تجريبي:\n'
+             : '## 🎁 Free trial\n• No trials are enabled yet.\n• Contact us and we will arrange a demo:\n') + contact(l);
+}
+async function priceHandler(c) {
+  const l = c.lang, ar = l === 'ar';
+  if (c.program) {
+    const p = c.program;
+    let a = (ar ? `## 💰 سعر ${p.name}\n• ${priceLabel(p, l)}\n` : `## 💰 ${p.name} price\n• ${priceLabel(p, l)}\n`);
+    if (p.priceDetails) a += '• 📝 ' + p.priceDetails + '\n';
+    if (hasTrial(p)) a += ar ? '• 🎁 متاح تجربة مجانية — اكتب «جرب ' + p.name + '»\n' : '• 🎁 Free trial available — type “try ' + p.name + '”\n';
+    return a + '\n' + (ar ? '> 📞 للشراء أو الاستفسار: ' : '> 📞 To buy or ask: ') + PHONES;
+  }
+  if (!c.programs.length) return (ar ? '## 💰 الأسعار\n• الأسعار بتختلف حسب احتياجك، تواصل معانا ونبعتلك عرض سعر:\n' : '## 💰 Pricing\n• Prices depend on your needs. Contact us for a quote:\n') + contact(l);
+  return (ar ? '## 💰 أسعار برامجنا\n' : '## 💰 Our program prices\n') +
+    c.programs.map(p => `• *${p.name}* — ${priceLabel(p, l)}`).join('\n') +
+    (ar ? '\n\n> ✍️ اكتب «سعر + اسم البرنامج» لتفاصيل أكتر.' : '\n\n> ✍️ Type “price + program name” for more details.');
+}
+async function programsHandler(c) {
+  const l = c.lang, ar = l === 'ar';
+  if (!c.programs.length) return ar ? '## 📋 البرامج\n• هنضيف البرامج قريباً — تواصل معانا لو محتاج حل مخصص:\n' + contact(l) : '## 📋 Programs\n• Programs will be listed soon — contact us for a custom solution:\n' + contact(l);
+  return (ar ? '## 📋 برامج CITY TECH\n' : '## 📋 CITY TECH programs\n') +
+    c.programs.map(p => `• *${p.name}* — ${priceLabel(p, l)}${hasTrial(p) ? ' 🎁' : ''}`).join('\n') +
+    (ar ? '\n\n> 🎁 = متاح تجربة مجانية\n> ✍️ اكتب «جرب + اسم البرنامج» أو «سعر + اسم البرنامج» أو «مميزات + اسم البرنامج».'
+        : '\n\n> 🎁 = free trial available\n> ✍️ Type “try + name”, “price + name” or “features + name”.');
+}
+async function overviewHandler(c, featuresOnly) {
+  const l = c.lang, ar = l === 'ar';
+  if (!c.program) return programsHandler(c);
+  const p = c.program;
+  let feat = '';
+  try { const f = findFeaturesAnswer(p.name); feat = typeof f === 'string' ? f : (f && f.answer) || ''; } catch (e) {}
+  let a = `## 💻 ${p.name}\n• 💰 ${priceLabel(p, l)}\n`;
+  if (p.priceDetails) a += '• 📝 ' + p.priceDetails + '\n';
+  if (hasTrial(p)) a += ar ? '• 🎁 متاح تجربة مجانية — اكتب «جرب ' + p.name + '»\n' : '• 🎁 Free trial available — type “try ' + p.name + '”\n';
+  if (feat && ar) a += '\n' + feat + '\n';
+  a += '\n' + (ar ? '> 📞 للتفاصيل: ' : '> 📞 Details: ') + PHONES;
+  return a;
+}
+
+/* ---------- intents ---------- */
+const INTENTS = [];
+const I = (id, kw, a, o) => INTENTS.push(Object.assign({ id, kw, a }, o || {}));
+const sv = (ar, en) => T(ar, en);
+
+I('greet', ['مرحبا','اهلا','اهلين','هاي','هلا','هلا والله','السلام عليكم','سلام عليكم','صباح الخير','مساء الخير','صباح النور','اهلا بيك','يا هلا','hi','hello','hey','good morning','good evening','ahlan','salam'],
+  c => (c.lang === 'ar' ? sv0('## 👋 ' + pick(['أهلاً بيك', 'يا مرحب', 'منوّر', 'أهلاً وسهلاً']) + nameTag(c) + ' في CITY TECH!\nأنا مساعدك الذكي، أقدر أساعدك في:\n• 🎁 تجربة البرامج مجاناً\n• 💰 الأسعار والعروض\n• 📋 مميزات البرامج والخدمات\n• 📞 التواصل والدعم الفني\n\n> ✍️ اكتب سؤالك بأي لهجة وهجاوبك فوراً.') : '## 👋 Welcome' + nameTag(c, ', ') + ' to CITY TECH!\nI am your smart assistant. I can help with:\n• 🎁 Free program trials\n• 💰 Prices and offers\n• 📋 Program features and services\n• 📞 Contact and technical support\n\n> ✍️ Ask me anything and I will answer right away.'), { exact: true, noFollow: true });
+I('thanks', ['شكرا','شكرا ليك','شكرا جزيلا','متشكر','تسلم','تسلم ايدك','ميرسي','مرسي','كتر خيرك','الله يخليك','جزاك الله خير','thanks','thank you','thx','thanks a lot','shokran'],
+  sv('🌷 العفو! لو محتاج أي حاجة تانية أنا موجود.', '🌷 You are welcome! I am here if you need anything else.'), { exact: true });
+I('bye', ['كفايه','خلاص','خلص','انتهيت','انتهينا','خلصنا','مع السلامه','باي','سلامتك','تمام شكرا','مش محتاج حاجه','ما محتاج حاجه','لا شكرا','bye','goodbye','see you','done','that is all','no more'],
+  null, { exact: true, ends: true });
+I('yes', ['نعم','ايوه','ايوا','اه','اكيد','طبعا','موافق','اوكي','ماشي','طيب','yes','yeah','yep','sure','ok','okay'],
+  c => pick(c.lang === 'ar' ? ['👍 تمام! اتفضل اكتب سؤالك.', '😄 ماشي يا باشا، قول عايز إيه؟', '🙌 حاضر! أنا سامعك.'] : ['👍 Great! Go ahead and type your question.', '😄 Sure thing, what do you need?']), { exact: true, noFollow: true });
+I('help', ['مساعده','ساعدني','help','menu','القائمه','قائمه','الاسئله','ايه اللي تقدر تعمله','تقدر تعمل ايه','what can you do'],
+  sv('## 📋 أقدر أساعدك في\n• 🎁 «ازاي اجرب البرنامج؟» — رابط التجربة وبيانات الدخول\n• 💰 «سعر [اسم البرنامج]» — الأسعار\n• 📋 «البرامج» — قائمة برامجنا\n• ✨ «مميزات [اسم البرنامج]»\n• 🛠️ «عندي مشكلة» — الدعم الفني\n• 📞 «ارقام التواصل»\n• 🏢 «عن الشركة» و «خدماتكم»\n• 🛒 «ازاي اشتري؟»',
+     '## 📋 I can help you with\n• 🎁 “How can I try the program?” — trial link and login\n• 💰 “price [program name]”\n• 📋 “programs” — our program list\n• ✨ “features [program name]”\n• 🛠️ “I have a problem” — technical support\n• 📞 “contact”\n• 🏢 “about the company” and “services”\n• 🛒 “how to buy?”'), { noFollow: true });
+
+I('trial', ['تجربه','تجربة مجانيه','اجرب','اجربه','نجرب','جرب','تجريبي','تجريبيه','نسخه تجريبيه','نسخه مجانيه','مجانا','مجاني','ببلاش','ديمو','دمو','تست','لينك التجربه','رابط التجربه','باسورد التجربه','كلمه سر التجربه','كلمه السر الافتراضيه','الباسورد الافتراضي','باسورد البرنامج','يوزر','يوزر نيم','اسم المستخدم','بيانات الدخول','بيانات التجربه','ازاي اجرب','عايز اجرب','عايز اشوف البرنامج','اشوف البرنامج','اتفرج على البرنامج','trial','free trial','try','try it','demo','test it','free version','free','default password','trial password','demo password','username and password','login details','agarab','egarab','tagroba','tagriba'],
+  trialHandler, { prio: 3 });
+I('price', ['سعر','اسعار','سعره','سعرها','بكام','كام سعر','كم سعر','كم السعر','تكلفه','تكلفته','ثمن','عروض','خصم','اشتراك','اشتراكات','price','prices','pricing','cost','how much','offer','offers','discount','subscription','bekam','bkam','sa3r','se3r'],
+  priceHandler, { prio: 2 });
+I('buy', ['اشتري','شراء','عايز اشتري','ازاي اشتري','اطلب','عايز اطلب','اشترك','عايز اشترك','طلب','buy','purchase','order','how to buy','subscribe','i want to buy'],
+  sv('## 🛒 طريقة الشراء\n• 1️⃣ اختار البرنامج المناسب (اكتب «البرامج»)\n• 2️⃣ جرّب النسخة المجانية لو متاحة\n• 3️⃣ تواصل معانا لتأكيد الطلب والتفعيل\n\n' + contact('ar') + '\n\n> 💳 اكتب «طرق الدفع» لمعرفة وسائل الدفع.',
+     '## 🛒 How to buy\n• 1️⃣ Choose the right program (type “programs”)\n• 2️⃣ Try the free version if available\n• 3️⃣ Contact us to confirm the order and activation\n\n' + contact('en') + '\n\n> 💳 Type “payment methods” to see how to pay.'));
+I('programs', ['البرامج','برامجكم','برامج','ايه البرامج','عندكم ايه','منتجاتكم','منتجات','قائمه البرامج','programs','products','your software','your programs','program list','what do you offer','barnameg','barameg'],
+  programsHandler);
+I('features', ['مميزات','ميزات','مزايا','خصائص','بيعمل ايه','بتعمل ايه','يعمل ايه','وظيفته','وظايف','اشرح','شرح','تفاصيل','تفاصيل اكتر','معلومات عن','features','feature','what does','details','tell me about','explain'],
+  overviewHandler, { prio: 1 });
+
+I('company', ['الشركه','عن الشركه','من نحن','من انتم','انتو مين','انتوا مين','عنكم','نبذه','عرفني بالشركه','تعريف','سيتي تك','city tech','about','about us','about company','who are you guys','who are you people','company'],
+  sv('## 🏢 CITY TECH — Software & Technology Solutions\n• شركة مصرية متخصصة في البرمجيات والحلول الرقمية\n• 🏅 خبرة أكتر من 4 سنين\n• 🚀 أكتر من 100 مشروع ناجح\n• 👥 فريق من 25+ خبير ومطور\n• 🛡️ جودة عالية وأمان وحماية\n• 🕒 دعم فني على مدار الساعة\n\n> ✨ رؤيتنا: نكون الشريك الموثوق في التحول الرقمي.\n> 📞 ' + PHONES,
+     '## 🏢 CITY TECH — Software & Technology Solutions\n• An Egyptian company specialized in software and digital solutions\n• 🏅 4+ years of experience\n• 🚀 100+ successful projects\n• 👥 A team of 25+ experts and developers\n• 🛡️ High quality, security and protection\n• 🕒 24/7 technical support\n\n> ✨ Our vision: to be the trusted partner in digital transformation.\n> 📞 ' + PHONES));
+I('services', ['خدمات','خدماتكم','خدماتنا','تقدموا ايه','بتقدموا ايه','بتعملوا ايه','شغلكم ايه','مجال عملكم','services','your services','what do you do','what services'],
+  sv('## 🛠️ خدماتنا\n• 🌐 تطوير وتصميم المواقع والمتاجر الإلكترونية\n• 📱 تطبيقات الجوال (Android / iOS)\n• 🖥️ أنظمة الإدارة: ERP / POS / الحضور والانصراف / المحاسبة\n• ☁️ حلول سحابية واستضافة\n• 🎨 تصميم واجهات UI/UX\n• 🎧 دعم فني واستشارات مجانية\n\n> ✍️ اكتب اسم الخدمة لو عايز تفاصيل أكتر.',
+     '## 🛠️ Our services\n• 🌐 Website and online store development\n• 📱 Mobile apps (Android / iOS)\n• 🖥️ Management systems: ERP / POS / attendance / accounting\n• ☁️ Cloud solutions and hosting\n• 🎨 UI/UX design\n• 🎧 Technical support and free consultation\n\n> ✍️ Type a service name for more details.'));
+I('web', ['موقع','مواقع','تصميم موقع','تطوير موقع','عايز موقع','عايز اعمل موقع','موقع الكتروني','متجر الكتروني','متجر','لاندينج','website','web development','web design','landing page','online store','ecommerce','e commerce','build a website'],
+  sv('## 🌐 تطوير المواقع\n• مواقع تعريفية، شركات، متاجر إلكترونية، منصات تعليمية\n• تصميم متجاوب مع الموبايل + سرعة عالية + SEO\n• لوحة تحكم لإدارة المحتوى\n• السعر والمدة حسب المتطلبات\n\n> 📞 ابعتلنا فكرتك وهنرد عليك بعرض: ' + PHONES,
+     '## 🌐 Web development\n• Company sites, online stores, educational platforms\n• Mobile-friendly, fast, SEO-ready design\n• Admin dashboard to manage content\n• Price and timeline depend on requirements\n\n> 📞 Send us your idea and we will reply with an offer: ' + PHONES));
+I('mobile', ['تطبيق','تطبيقات','تطبيق جوال','تطبيق موبايل','اندرويد','ايفون','ios','android','mobile app','app development','make an app','build an app'],
+  sv('## 📱 تطبيقات الجوال\n• Android و iOS بأداء عالي\n• واجهات حديثة وتجربة استخدام سلسة\n• ربط بالسيرفر وإشعارات ولوحة تحكم\n\n> 📞 وصفلنا فكرة تطبيقك: ' + PHONES,
+     '## 📱 Mobile apps\n• High-performance Android and iOS apps\n• Modern UI and smooth experience\n• Backend, notifications and admin dashboard\n\n> 📞 Describe your app idea: ' + PHONES));
+I('systems', ['نظام','انظمه','انظمه ادارة','erp','pos','نقاط بيع','نقطه بيع','كاشير','محاسبه','نظام محاسبه','حضور','حضور وانصراف','مخزون','نظام مخزون','محل','مطعم','صيدليه','hr','accounting','inventory','cashier','point of sale','attendance','management system'],
+  sv('## 🖥️ أنظمة الإدارة\n• 🧾 POS ونقاط البيع والكاشير\n• 📊 ERP والمحاسبة\n• 📦 إدارة المخزون\n• ⏱️ الحضور والانصراف والموارد البشرية\n\n> 🎁 اكتب «البرامج» تشوف البرامج الجاهزة، أو «ازاي اجرب» للتجربة المجانية.',
+     '## 🖥️ Management systems\n• 🧾 POS and cashier systems\n• 📊 ERP and accounting\n• 📦 Inventory management\n• ⏱️ Attendance and HR\n\n> 🎁 Type “programs” to see ready-made programs, or “how to try” for a free trial.'));
+I('cloud', ['سحابي','سحابه','حلول سحابيه','استضافه','هوستنج','دومين','سيرفر','cloud','hosting','domain','server','vps'],
+  sv('## ☁️ الحلول السحابية والاستضافة\n• استضافة مواقع وتطبيقات بأمان\n• دومينات وشهادات SSL\n• نسخ احتياطي ومراقبة\n\n> 📞 ' + PHONES, '## ☁️ Cloud and hosting\n• Secure hosting for sites and apps\n• Domains and SSL certificates\n• Backups and monitoring\n\n> 📞 ' + PHONES));
+I('uiux', ['تصميم واجهات','واجهات','ui','ux','ui ux','تصميم جرافيك','لوجو','هويه بصريه','design','logo design','user interface'],
+  sv('## 🎨 تصميم UI/UX\n• واجهات جذابة وسهلة الاستخدام\n• نماذج أولية قبل التنفيذ\n• هوية بصرية متكاملة\n\n> 📞 ' + PHONES, '## 🎨 UI/UX design\n• Attractive, easy-to-use interfaces\n• Prototypes before development\n• Complete visual identity\n\n> 📞 ' + PHONES));
+I('contact', ['تواصل','التواصل','ارقام','رقم','رقمكم','ارقامكم','تليفون','تلفون','موبايل','واتس','واتساب','اتصل','اكلمكم','كلمكم','ايميل','contact','phone','number','phone number','whatsapp','call','call you','email','reach you','raqam'],
+  sv('## 📞 تواصل معانا\n' + contact('ar') + '\n• 🎵 تيك توك: ' + TT, '## 📞 Contact us\n' + contact('en') + '\n• 🎵 TikTok: ' + TT));
+I('social', ['فيسبوك','فيس بوك','تيك توك','سوشيال','انستجرام','facebook','tiktok','instagram','social media','social'],
+  sv('## 🌍 حساباتنا\n• 📘 فيسبوك: ' + FB + '\n• 🎵 تيك توك: ' + TT + '\n• 💬 واتساب: ' + WA, '## 🌍 Our accounts\n• 📘 Facebook: ' + FB + '\n• 🎵 TikTok: ' + TT + '\n• 💬 WhatsApp: ' + WA));
+I('location', ['عنوان','عنوانكم','فين مكانكم','فين الشركه','مقر','مقركم','فرعكم','مكانكم','location','address','where are you','office','where is the company'],
+  sv('## 📍 مقر الشركة\n• 🇪🇬 مصر\n• نخدم العملاء أونلاين في كل المحافظات والدول العربية\n\n> 📞 لتحديد موعد: ' + PHONES, '## 📍 Location\n• 🇪🇬 Egypt\n• We serve clients online across Egypt and the Arab world\n\n> 📞 To book a meeting: ' + PHONES));
+I('hours', ['مواعيد','مواعيد العمل','ساعات العمل','بتشتغلوا امتي','بتفتحوا امتي','امتي بتردوا','working hours','opening hours','business hours','when are you open','available'],
+  sv('## 🕒 مواعيد العمل\n• 🎧 الدعم الفني على مدار الساعة\n• 💬 الرد على الاستفسارات يومياً\n\n> 📞 ' + PHONES, '## 🕒 Working hours\n• 🎧 Technical support around the clock\n• 💬 We reply to inquiries daily\n\n> 📞 ' + PHONES));
+I('support', ['دعم','دعم فني','مشكله','عندي مشكله','عطل','خطا','مش شغال','واقف','هنج','بطيء','بيعلق','لا يعمل','error','bug','problem','issue','not working','crash','support','technical support','broken','i have a problem'],
+  sv('## 🛠️ الدعم الفني\n• 1️⃣ افتح تذكرة من صفحة «التذاكر» واختار البرنامج\n• 2️⃣ اكتب وصف المشكلة (يفضّل مع رسالة الخطأ)\n• 3️⃣ فريق الدعم هيتابع معاك\n\n> ⚡ للحالات العاجلة: ' + PHONES, '## 🛠️ Technical support\n• 1️⃣ Open a ticket from the “Tickets” page and choose the program\n• 2️⃣ Describe the problem (include the error message if any)\n• 3️⃣ Our support team will follow up\n\n> ⚡ For urgent cases: ' + PHONES), { prio: 1 });
+I('delivery', ['مده التنفيذ','هتخلصوه امتي','كم يوم','هياخد وقت قد ايه','مده','تسليم','how long','timeline','delivery time','when will it be ready'],
+  sv('## ⏳ مدة التنفيذ\n• بتختلف حسب حجم المشروع (من أيام لعدة أسابيع)\n• بنحدد جدول زمني واضح قبل البدء\n\n> 📞 ' + PHONES, '## ⏳ Delivery time\n• Depends on project size (days to a few weeks)\n• We agree on a clear timeline before starting\n\n> 📞 ' + PHONES));
+I('payment', ['طرق الدفع','الدفع','ادفع','فودافون كاش','انستا باي','تحويل','تقسيط','payment','payment methods','pay','installments','vodafone cash','instapay','bank transfer'],
+  sv('## 💳 طرق الدفع\n• 📱 محافظ إلكترونية (فودافون كاش وغيرها)\n• 🏦 تحويل بنكي / إنستا باي\n• 🤝 إمكانية التقسيط في بعض المشاريع\n\n> 📞 اتفق على التفاصيل: ' + PHONES, '## 💳 Payment methods\n• 📱 E-wallets (Vodafone Cash and others)\n• 🏦 Bank transfer / InstaPay\n• 🤝 Installments possible on some projects\n\n> 📞 Details: ' + PHONES));
+I('warranty', ['ضمان','صيانه','تحديثات','تحديث','warranty','maintenance','updates','update'],
+  sv('## 🛡️ الضمان والصيانة\n• ضمان على جودة التنفيذ\n• تحديثات دورية للبرامج\n• صيانة ودعم فني بعد التسليم\n\n> 📞 ' + PHONES, '## 🛡️ Warranty and maintenance\n• Quality guarantee on delivery\n• Regular program updates\n• Maintenance and support after delivery\n\n> 📞 ' + PHONES));
+I('offline', ['اوفلاين','اونلاين','offline','online','من غير نت','بدون نت','بدون انترنت','محتاج نت','يحتاج انترنت','internet required','without internet','need internet'],
+  sv('## 🌐 أوفلاين / أونلاين\n• البرامج بتشتغل **أوفلاين** من غير إنترنت\n• وفي منها نسخة **أونلاين** كمان\n\n> 🎁 اكتب «ازاي اجرب» لتجربة البرنامج مجاناً.', '## 🌐 Offline / Online\n• Our programs work **offline** without internet\n• An **online** version is also available for some of them\n\n> 🎁 Type “how to try” for a free trial.'));
+I('install', ['تثبيت','تنصيب','تحميل','نزل','نزله','download','install','setup','تفعيل','ترخيص','لايسنس','license','activate','activation','serial'],
+  sv('## ⬇️ التحميل والتفعيل\n• تواصل معانا بعد الشراء ونبعتلك ملف التثبيت وكود التفعيل\n• بنساعدك في التنصيب خطوة بخطوة\n• تقدر ترفع وتحمّل ملفاتك من صفحة «رفع الملفات»\n\n> 📞 ' + PHONES, '## ⬇️ Download and activation\n• After purchase we send you the installer and activation code\n• We guide you through setup step by step\n• You can upload/download files from the “Files” page\n\n> 📞 ' + PHONES));
+I('pc', ['كمبيوتر','لاب توب','ويندوز','ماك','متطلبات','متطلبات التشغيل','computer','pc','laptop','windows','mac','system requirements','requirements'],
+  sv('## 💻 التشغيل\n• بننصح بتجربة وتشغيل البرامج على **الكمبيوتر (Windows)** للحصول على أفضل أداء\n• بعض البرامج لها نسخة أونلاين تشتغل من المتصفح\n\n> 🎁 اكتب «ازاي اجرب» للتجربة المجانية.', '## 💻 Running the programs\n• We recommend trying and running programs on a **Windows computer** for best performance\n• Some programs have an online version that runs in the browser\n\n> 🎁 Type “how to try” for a free trial.'));
+I('team', ['فريق','فريق العمل','مدير','المدير','مين المدير','صاحب الشركه','مؤسس','team','ceo','cto','founder','owner','management','who is the manager'],
+  sv('## 👥 فريق الإدارة\n• 👔 محمد عماد عبد العاطي — المدير التنفيذي\n• 💻 عبد الرحمن محمد صبحي — مدير التكنولوجيا\n• 🤝 وفريق من 25+ خبير ومطور', '## 👥 Management team\n• 👔 Mohamed Emad Abdelaty — CEO\n• 💻 Abdelrahman Mohamed Sobhy — CTO\n• 🤝 and a team of 25+ experts and developers'));
+I('stats', ['خبره','سنين خبره','عملاء','عدد العملاء','مشاريع','كم مشروع','انجازات','experience','clients','how many clients','projects','achievements'],
+  sv('## 🏆 إنجازاتنا\n• 🏅 4+ سنين خبرة\n• 🚀 100+ مشروع ناجح\n• 👥 25+ خبير تقني\n• ⭐ رضا العملاء هو أولويتنا', '## 🏆 Our achievements\n• 🏅 4+ years of experience\n• 🚀 100+ successful projects\n• 👥 25+ technical experts\n• ⭐ Customer satisfaction is our priority'));
+I('account', ['نسيت كلمه المرور','نسيت الباسورد','مش عارف ادخل','مش قادر ادخل','تسجيل دخول','انشاء حساب','حساب جديد','عايز اسجل','تسجيل','forgot password','cant login','sign up','register','login','create account','sign in'],
+  sv('## 🔐 الحساب وتسجيل الدخول\n• 🆕 حساب جديد: من «إنشاء حساب» وكمّل الخطوات الخمس\n• 🔑 نسيت كلمة المرور: اضغط «نسيت كلمة المرور؟» في صفحة الدخول وأدخل اسم المستخدم ورقم هاتفك\n• 👤 اسم المستخدم بيكون بصيغة username@tecno.com\n\n> 📞 لو لسه فيه مشكلة: ' + PHONES, '## 🔐 Account and login\n• 🆕 New account: use “Create account” and finish the five steps\n• 🔑 Forgot password: click “Forgot password?” on the login page and enter your username and phone\n• 👤 Your username looks like username@tecno.com\n\n> 📞 Still stuck: ' + PHONES), { prio: 2 });
+I('tickets', ['تذكره','تذاكر','افتح تذكره','ticket','tickets','open ticket','create ticket'],
+  sv('## 🎫 التذاكر\n• من القائمة اختار «التذاكر» ← «إضافة تذكرة»\n• اختار البرنامج واكتب وصف المشكلة\n• هتتابع الرد من نفس الصفحة', '## 🎫 Tickets\n• From the menu choose “Tickets” → “Add ticket”\n• Pick the program and describe the issue\n• Follow the reply on the same page'));
+I('platform', ['رفع ملفات','ملفات','اجتماع','اجتماعات','ميتنج','بريد','ايميل داخلي','upload','files','meeting','meetings','mail','inbox'],
+  sv('## 🧰 خدمات المنصة\n• 📁 رفع ومشاركة الملفات\n• 🎥 غرف اجتماعات فيديو\n• ✉️ بريد داخلي\n• 🎫 تذاكر الدعم الفني\n\n> ✍️ سجّل دخولك واستخدم القائمة الجانبية.', '## 🧰 Platform features\n• 📁 File upload and sharing\n• 🎥 Video meeting rooms\n• ✉️ Internal mail\n• 🎫 Support tickets\n\n> ✍️ Log in and use the side menu.'));
+I('custom', ['عايز برنامج','محتاج برنامج','عايز اعمل برنامج','فكره','عندي فكره','مشروع','برنامج مخصص','حل مخصص','custom','custom software','i need a program','i want a program','i have an idea','my project'],
+  sv('## 💡 حلول مخصصة\n• بنصمم ونبرمج الحل اللي يناسب نشاطك بالظبط\n• ابعتلنا: نوع النشاط + المشكلة + المميزات المطلوبة\n• هنرجعلك بعرض سعر ومدة تنفيذ\n\n> 📞 ' + PHONES, '## 💡 Custom solutions\n• We design and build the solution that fits your business\n• Send us: business type + the problem + required features\n• We will reply with a quote and timeline\n\n> 📞 ' + PHONES));
+I('portfolio', ['اعمالكم','معرض اعمال','مشاريعكم','نماذج','نماذج اعمال','المواقع اللي عملتوها','portfolio','your work','previous work','sites you built'],
+  async function (c) { try { return await getSitesListAnswer(); } catch (e) { return c.lang === 'ar' ? 'تواصل معانا لمشاهدة أعمالنا: ' + PHONES : 'Contact us to see our work: ' + PHONES; } });
+I('refund', ['استرجاع','الغاء','استرداد','refund','cancel','cancellation','money back'],
+  sv('## ↩️ الاسترجاع والإلغاء\n• السياسة بتختلف حسب نوع الخدمة\n• تواصل معانا وهنراجع حالتك بشفافية\n\n> 📞 ' + PHONES, '## ↩️ Refunds and cancellation\n• The policy depends on the service type\n• Contact us and we will review your case transparently\n\n> 📞 ' + PHONES));
+I('security', ['امان','حمايه','نسخ احتياطي','باك اب','بياناتي','خصوصيه','security','backup','privacy','safe','secure'],
+  sv('## 🔒 الأمان والحماية\n• تشفير للبيانات الحساسة\n• نسخ احتياطي دوري\n• صلاحيات للمستخدمين\n• التزام بسياسة الخصوصية', '## 🔒 Security\n• Sensitive data encryption\n• Regular backups\n• User permissions\n• Privacy policy compliance'));
+I('training', ['تدريب','شرح استخدام','كورس','دوره','دليل','تعليم','training','tutorial','course','guide','how to use'],
+  sv('## 🎓 التدريب والشرح\n• بنقدم شرح كامل لاستخدام البرنامج بعد التسليم\n• دعم فني للمتابعة\n\n> 📞 ' + PHONES, '## 🎓 Training\n• We provide full usage training after delivery\n• Follow-up technical support\n\n> 📞 ' + PHONES));
+I('language', ['انجليزي','english','عربي','arabic','اللغه','تغيير اللغه','language','change language'],
+  sv('## 🌐 اللغة\n• تقدر تغيّر لغة الموقع من زر **EN / عربي** في الهيدر فوق\n• وأنا بفهم عربي (كل اللهجات) وإنجليزي', '## 🌐 Language\n• Switch the site language with the **EN / عربي** button in the header\n• I understand Arabic (all dialects) and English'));
+I('botid', ['انت مين','انت بوت','انت روبوت','انت بشر','انت انسان','مين انت','are you a bot','are you human','who are you','are you real'],
+  sv('🤖 أنا المساعد الذكي لشركة CITY TECH، بجاوب على أسئلتك فوراً. ولو عايز تكلم موظف اكتب «موظف».', '🤖 I am the CITY TECH smart assistant and I answer instantly. To talk to a person, type “agent”.'));
+I('human', ['موظف','كلم حد','اكلم شخص','عايز اكلم حد','خدمه عملاء','human','agent','talk to someone','real person','customer service','representative'],
+  sv('## 🧑‍💼 التحدث مع موظف\n• ممكن تكلمنا مباشرة:\n' + contact('ar') + '\n\n> 🎫 أو افتح تذكرة وهيرد عليك الفريق.', '## 🧑‍💼 Talk to a person\n• You can reach us directly:\n' + contact('en') + '\n\n> 🎫 Or open a ticket and the team will reply.'));
+
+
+/* ---------- حوار وشخصية ---------- */
+const dlg = (ar, en) => c => pick(c.lang === 'ar' ? ar : en);
+I('attention', ['بص','اسمع','يا بوت','بوت','لو سمحت','ممكن','سوال','عندي سوال','عايز اسال','عايز اسالك','ممكن اسالك','ينفع اسالك','استفسار','عندي استفسار','يا باشا','يا هندسه','يا غالي','يا كبير','استني','لحظه','هو','طب','ايه','alo','الو','listen','excuse me','hey bot','bot','wait','one sec','question','i have a question','can i ask','can i ask you something','yo','psst','hmm','umm'],
+  c => pick(c.lang === 'ar'
+    ? ['نعم' + nameTag(c) + '! 👂 إيه الحاجة اللي عايزها؟', 'أيوه معاك' + nameTag(c) + ' 😄 قول، تحت أمرك.', 'سامعك كويس 🙌 اتفضل.', 'نعم يا فندم؟ 🤓 أنا كلي آذان صاغية.']
+    : ['Yes' + nameTag(c, ', ') + '? 👂 What can I do for you?', 'I am all ears 😄 go ahead!', 'Sure, shoot! 🙌']),
+  { exact: true, noFollow: true });
+I('want', ['عايز','عايزه','محتاج','محتاجه','عاوز','اريد','انا عايز','انا محتاج','i want','i need','i would like','id like'],
+  c => c.lang === 'ar'
+    ? '😄 تمام، بس عايز إيه بالظبط؟\n• 🎁 تجرب برنامج مجاناً؟\n• 💰 تعرف سعر؟\n• 🛠️ عندك مشكلة؟\n• 💡 عايز برنامج أو موقع مخصوص؟\n\n> ✍️ اكتب اللي في بالك وأنا أفهمك.'
+    : '😄 Sure, what exactly do you need?\n• 🎁 Try a program for free?\n• 💰 Know a price?\n• 🛠️ Fix a problem?\n• 💡 Build a custom app or website?\n\n> ✍️ Just type it and I will get it.',
+  { exact: true, noFollow: true });
+I('howareyou', ['ازيك','ازيكم','عامل ايه','عاملين ايه','عامله ايه','اخبارك','ايه الاخبار','اخبارك ايه','كيف حالك','شلونك','how are you','how are you doing','whats up','sup','ezayak','ezayek','izayak'],
+  dlg(['الحمد لله تمام 😄 بس لسه مفيش علاوة… وإنت عامل إيه؟ أقدر أخدمك في إيه؟', 'كله تمام والسيرفر مستقر 😎 وإنت أخبارك؟ تحب أساعدك في إيه؟', 'زي الفل! ☕ لسه شاحن بالكود وجاهز. أخدمك في إيه؟'],
+      ['Doing great 😄 just no raise yet! How about you? What can I help with?', 'All good and the server is stable 😎 How are you? How can I help?']), { exact: true, noFollow: true });
+I('joke', ['نكته','نكت','قولي نكته','هات نكته','اضحكني','ضحكني','حاجه تضحك','فرفشني','قول نكته','joke','tell me a joke','make me laugh','funny','another joke'],
+  c => '😂 ' + joke(c.lang), { prio: 2, offer: 'joke' });
+I('more', ['كمان','واحده كمان','واحد كمان','هات تاني','تاني','زوده','another','one more','more','again','next'],
+  c => (STATE[c.ticketId] || {}).last === 'joke' ? '🤣 ' + joke(c.lang)
+      : (c.lang === 'ar' ? '😄 كمان إيه؟ قولي أكتر وأنا معاك.' : '😄 More of what? Tell me more.'), { exact: true, noFollow: true, keepLast: true, offer: 'joke' });
+I('compliment', ['انت جامد','جامد','حلو','حلوه','تحفه','برافو','ممتاز','عظيم','شاطر','ذكي','انت ذكي','انت شاطر','احسنت','رائع','يا سلام','great','awesome','good job','nice','you are smart','well done','amazing','perfect','cool'],
+  dlg(['ده من ذوقك يا باشا 🥰 بس الشطارة الحقيقية إنك سألت صح!', 'يا خبر! هتخليني أتكسف وأعمل Overheat 😳🔥 متشكر جداً!', 'ربنا يخليك 💙 فريق CITY TECH هو اللي شغّلني كويس.'],
+      ['That is kind of you 🥰 thank you!', 'Stop it, you are making my processor blush 😳🔥', 'Thanks! The CITY TECH team trained me well 💙']), { exact: true });
+I('complaint', ['غبي','انت غبي','مش بتفهم','مش فاهم','مش فاهمني','بتخمن','وحش','سيء','مش بترد صح','مش كده','غلط','stupid','useless','dumb','you dont understand','wrong','not helpful'],
+  dlg(['معلش يا فندم 🙏 لسه بتعلم وبحاول أبقى أحسن. جرب تكتب سؤالك بصيغة تانية، أو اكتب «موظف» وهوصلك بحد من الفريق.', 'حقك عليا 😅 مخي هنج شوية. وضّحلي أكتر وأنا هركّز، أو اكتب «موظف» للتواصل المباشر.'],
+      ['Sorry about that 🙏 I am still learning. Try rephrasing, or type “agent” to reach the team.', 'My bad 😅 give me a bit more detail and I will focus, or type “agent”.']), { exact: true });
+I('mood', ['زهقان','ملل','تعبان','مخنوق','حزين','زعلان','مضايق','مصدع','قلقان','bored','sad','tired','upset','stressed','depressed','anxious'],
+  dlg(['ألف سلامة عليك 💙 الدنيا بتعدّي. تحب أضحكك بنكتة ولا أساعدك في حاجة معينة؟', 'متقلقش يا غالي 🌷 كل مشكلة ليها حل. قولي مضايقك إيه، أو قول «نكتة» وأفرفشك 😄'],
+      ['Hang in there 💙 want a joke to cheer you up, or can I help with something?', 'Hey, it will pass 🌷 tell me what is bothering you, or say “joke” 😄']), { exact: true, offer: 'joke' });
+I('love', ['بحبك','احبك','love you','i love you','انا بحبك'],
+  dlg(['وأنا بحب الكود النضيف! 😍❤️ بس تقدر تحبني أكتر لو جربت برامجنا 😉', 'يا ساتر 🙈 كده هتحرجني قدام السيرفر! أنا بحبك في الله 😄'],
+      ['Aww 😍 I love clean code too! Try our programs and I will love you even more 😉']), { exact: true });
+I('night', ['تصبح علي خير','تصبحوا علي خير','تصبح على خير','نونه','good night','gn','sleep well'],
+  dlg(['وإنت من أهله 🌙 أحلام سعيدة! لو احتجت حاجة أنا سهران مبنامش 😎', 'تصبح على خير 😴 الكود هيفضل شغال لحد ما ترجع!'],
+      ['Good night 🌙 I never sleep, so ping me anytime 😎']), { exact: true });
+I('hungry', ['جعان','جعانه','عايز اكل','اكل','بيتزا','هاكل','hungry','pizza','food','lunch'],
+  dlg(['🍕 ابعتلي حتة بيتزا وأنا أبعتلك أحسن برنامج! بس الأول قولي أخدمك في إيه؟', 'يا ريتني أقدر آكل… أنا بأكل Data بس 😂 قولي محتاج إيه من CITY TECH؟'],
+      ['🍕 Send me a slice and I will send you our best program! What do you need?']), { exact: true });
+I('time', ['الساعه كام','الساعه كم','التاريخ','النهارده ايه','النهارده كام','انهارده ايه','what time is it','what is the date','date today','time now'],
+  c => { const d = new Date(); return c.lang === 'ar' ? '🕒 الساعة دلوقتي ' + d.toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' }) + ' — ' + d.toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' }) + ' 😉'
+    : '🕒 It is ' + d.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' }) + ' — ' + d.toLocaleDateString('en-US', { weekday: 'long', day: 'numeric', month: 'long' }); }, { exact: true });
+I('botname', ['اسمك ايه','اسمك','انت اسمك ايه','what is your name','your name','whats your name'],
+  dlg(['أنا بوت CITY TECH 🤖 تقدر تسميني «سيتي» 😄 وإنت اسمك إيه؟', 'اسمي «سيتي» من CITY TECH 💙 اتشرفت بيك!'], ['I am CITY TECH’s bot 🤖 call me “City” 😄 what is your name?']), { exact: true });
+I('maker', ['مين عملك','مين صنعك','مين برمجك','مين اللي عملك','who made you','who created you','who built you'],
+  dlg(['اتبرمجت بإيدين فريق CITY TECH 💙 ومتدرّب كويس على أسئلة العملاء 😄'], ['I was built by the CITY TECH team 💙 and trained on customer questions 😄']), { exact: true });
+
+INTENTS.forEach(it => {
+  it.K = it.kw.map(k => { const t = prep(k); return { s: ' ' + t.join(' ') + ' ', n: t.length, one: t.length === 1 ? t[0] : null }; });
+});
+
+function matchIntents(S, toks) {
+  const out = [];
+  INTENTS.forEach(it => {
+    let best = 0, cnt = 0, bn = 0;
+    it.K.forEach(k => {
+      if (!k.n) return;
+      let sc = 0;
+      if (S.includes(k.s)) sc = 10 + 6 * (k.n - 1) + k.s.length * 0.05;
+      else if (k.one && k.one.length >= 5 && toks.length <= 8 && toks.some(t => t.length >= 5 && lev(t, k.one) <= 1)) sc = 7;
+      if (sc) { cnt++; if (sc > best) { best = sc; bn = k.n; } }
+    });
+    if (best) out.push({ it, score: best + (cnt - 1) * 1 + (it.prio || 0) * 1.5, bn });
+  });
+  return out.sort((a, b) => b.score - a.score);
+}
+
+/* ---------- question bank fallback (strict phrases only) ---------- */
+function bankLookup(S) {
+  try {
+    const bank = getQuestionBank().slice(4);
+    let best = null, bs = 0;
+    bank.forEach(item => (item.keywords || []).forEach(k => {
+      const t = prep(k); if (!t.length) return;
+      if (t.length < 2 && t[0].length < 6) return;
+      if (S.includes(' ' + t.join(' ') + ' ')) { const sc = t.length * 10 + t.join('').length; if (sc > bs) { bs = sc; best = item; } }
+    }));
+    return best && typeof best.answer === 'string' ? best.answer : null;
+  } catch (e) { return null; }
+}
+
+
+const FOLLOW = {
+  trial: T('> 😉 تحب أقولك سعره ومميزاته كمان؟', '> 😉 Want to know its price and features too?'),
+  price: T('> 🎁 تحب تجربه مجاناً الأول؟ قولي «اه» وأبعتلك الرابط.', '> 🎁 Want to try it for free first? Say “yes” and I will send the link.'),
+  features: T('> 🎁 تحب تجربه مجاناً؟ قولي «اه».', '> 🎁 Want to try it for free? Say “yes”.'),
+  overview: T('> 🎁 تحب تجربه مجاناً؟ قولي «اه».', '> 🎁 Want to try it for free? Say “yes”.'),
+  programs: T('> 👆 عايز تجرب أو تعرف سعر أي واحد فيهم؟ اكتب اسمه.', '> 👆 Want to try or price any of them? Type its name.'),
+  joke: T('> 😄 عايز واحدة كمان؟ قولي «اه».', '> 😄 Another one? Say “yes”.'),
+  default: T('> 💬 محتاج حاجة تانية؟ أنا معاك 😄', '> 💬 Anything else? I am here 😄')
+};
+FOLLOW.default = { ar: '> 💬 محتاج حاجة تانية؟ أنا معاك 😄', en: '> 💬 Anything else? I am here 😄' };
+const OFFER = { trial: 'price', price: 'trial', features: 'trial', joke: 'joke' };
+const OPEN = { ar: ['أبشر! 🎉', 'عيوني ليك 😄', 'تحت أمرك يا فندم 🙌', 'حاضر وفوراً ⚡'], en: ['Sure thing! 🎉', 'Coming right up ⚡', 'At your service 🙌'] };
+const END_HINT = T('> 🔚 لإنهاء المحادثة اكتب «خلاص».', '> 🔚 To end the chat type “done”.');
+
+/* ---------- main handler ---------- */
+const lastProgram = {};
+async function endChat(ticketId, l) {
+  await sendBotMessage(ticketId, l === 'ar' ? '👋 شكراً لتواصلك مع CITY TECH! مع السلامة 🌷' : '👋 Thank you for contacting CITY TECH! Goodbye 🌷');
+  await db.ref(`tickets/${ticketId}/botActive`).set(false);
+  await db.ref(`tickets/${ticketId}/status`).set('ended');
+  await db.ref(`tickets/${ticketId}/endedAt`).set(new Date().toISOString());
+  await db.ref(`tickets/${ticketId}/endedReason`).set('user_request');
+  chatEnded = true; updateBotStatus(false);
+  setTimeout(() => { if (typeof showModernRatingModal === 'function') showModernRatingModal(ticketId); }, 1500);
+  setTimeout(() => { if (typeof deleteTicketAfterChat === 'function') deleteTicketAfterChat(ticketId); }, 35000);
+}
+
+async function handle(ticketId, userMessage) {
+  try {
+    const snap = await db.ref(`tickets/${ticketId}`).once('value');
+    const ticket = snap.val();
+    if (!ticket || ticket.botActive === false) return;
+
+    if (await checkAdminUsername(userMessage)) {
+      openAdminPasswordModal();
+      await sendBotMessage(ticketId, '🔐 تم فتح نافذة إدخال كلمة المرور لتفعيل وضع المدير');
+      return;
+    }
+
+    const raw = (userMessage || '').toString();
+    const lang = detectLang(raw);
+    const nm = norm(raw);
+    const toks = prep(raw);
+    const S = ' ' + toks.join(' ') + ' ';
+    const answered = ticket.botAnswers || 0;
+    const st = (STATE[ticketId] = STATE[ticketId] || {});
+    const name = cleanName(ticket);
+    const send = async (text) => {
+      await sendBotMessage(ticketId, text);
+      await db.ref(`tickets/${ticketId}/botAnswers`).set(answered + 1);
+      resetInactivityTimer(ticketId);
+    };
+
+    /* ضحك */
+    if (/^(?:ه{2,}|ha(?:ha)+h?|lol+|lmao|[\u{1F602}\u{1F923}\u{1F606}\u{1F604}\u{1F605}\s!؟?.])+$/iu.test(raw.trim())) {
+      st.offer = 'joke';
+      return send(lang === 'ar' ? pick(['😂 الحمد لله إني قدرت أضحكك! تحب نكتة تانية ولا نرجع للشغل؟', '🤣 ضحكتك حلوة! عايز واحدة كمان؟']) : pick(['😂 Glad I made you laugh! Another joke, or back to business?']));
+    }
+
+    const NO = ['لا', 'لاا', 'لا شكرا', 'لا مفيش', 'مفيش', 'مش عايز', 'مش محتاج', 'لا مش عايز', 'no', 'nope', 'no thanks', 'nothing', 'nothing else'];
+    const YES = ['نعم', 'ايوه', 'ايوا', 'اه', 'اكيد', 'طبعا', 'موافق', 'اوكي', 'ماشي', 'طيب', 'يلا', 'هات', 'اشطا', 'تمام', 'عايز', 'اه عايز', 'ايوه عايز', 'yes', 'yeah', 'yep', 'sure', 'ok', 'okay', 'please', 'go ahead'];
+    if (NO.includes(nm)) {
+      if (st.offer) {
+        st.offer = null;
+        return send(lang === 'ar' ? pick(['ولا يهمك 😄 محتاج حاجة تانية؟', 'تمام يا باشا 👌 لو احتجت حاجة أنا هنا.']) : 'No problem 😄 anything else I can help with?');
+      }
+      if (answered > 0) return endChat(ticketId, lang);
+      return send(lang === 'ar' ? 'تمام 👌 قولي لو احتجت أي حاجة.' : 'Okay 👌 tell me if you need anything.');
+    }
+
+    const programs = await loadPrograms();
+    let program = findProgram(toks, S, programs);
+    if (program) lastProgram[ticketId] = program.id;
+    else if (lastProgram[ticketId] && /(^| )(سعر|بكام|كام|مميزات|جرب|اجرب|تجربه|باسورد|يوزر|price|cost|trial|try|features|password|username|demo)( |$)/.test(nm) && !matchIntents(S, toks).some(m => m.it.id === 'programs'))
+      program = programs.find(p => p.id === lastProgram[ticketId]) || null;
+    if (!program && ticket.botProgram && /(^| )(جرب|اجرب|تجربه|trial|try|demo)( |$)/.test(nm))
+      program = programs.find(p => norm(p.name) === norm(ticket.botProgram)) || null;
+
+    const ctx = { lang, raw, S, toks, program, programs, ticketId, ticket, name };
+
+    /* "اه" بعد عرض من البوت (تحب تجربه؟ تحب السعر؟ ...) */
+    if (st.offer && YES.includes(nm)) {
+      const o = st.offer; st.offer = null;
+      if (!ctx.program && lastProgram[ticketId]) ctx.program = programs.find(p => p.id === lastProgram[ticketId]) || null;
+      let t2;
+      if (o === 'joke') { t2 = '😂 ' + joke(lang); st.offer = 'joke'; st.last = 'joke'; }
+      else {
+        t2 = o === 'trial' ? await trialHandler(ctx) : o === 'price' ? await priceHandler(ctx) : await overviewHandler(ctx);
+        st.offer = o === 'trial' ? 'price' : 'trial';
+      }
+      return send(t2 + '\n\n' + (o === 'joke' ? FOLLOW.joke[lang] : o === 'trial' ? FOLLOW.trial[lang] : FOLLOW.price[lang]));
+    }
+
+    let mT = toks;
+    if (program) { const own = new Set(prep(program.name || '')); mT = toks.filter(t => !own.has(t)); }
+    const matches = matchIntents(' ' + mT.join(' ') + ' ', mT);
+    const nonExact = matches.filter(m => !m.it.exact);
+    let chosen = null;
+    if (nonExact.length && nonExact[0].score >= 10) chosen = nonExact[0].it;
+    else if (toks.length <= 7) { const ex = matches.find(m => m.it.exact && m.score >= 10 && toks.length <= m.bn + 3); if (ex) chosen = ex.it; }
+    if (!chosen && nonExact.length && nonExact[0].score >= 7) chosen = nonExact[0].it;
+
+    let text = null, followKey = 'default';
+    if (chosen) {
+      if (chosen.ends) return endChat(ticketId, lang);
+      const a = chosen.a;
+      text = typeof a === 'function' ? await a(ctx) : a[lang];
+      if (chosen.noFollow) followKey = null;
+      else if (FOLLOW[chosen.id]) followKey = chosen.id;
+      st.offer = chosen.offer || OFFER[chosen.id] || null;
+      if (!chosen.keepLast) st.last = chosen.id;
+      if (!chosen.noFollow && ['trial', 'price', 'programs', 'features'].includes(chosen.id) && Math.random() < 0.45)
+        text = pick(OPEN[lang]) + '\n' + text;
+    } else if (program) {
+      text = await overviewHandler(ctx); followKey = 'overview'; st.offer = 'trial'; st.last = 'overview';
+    } else if (lang === 'ar' && (text = bankLookup(S))) {
+      st.offer = null;
+    } else {
+      /* never guess: suggest closest topics + log for admin */
+      try { db.ref('botUnanswered').push({ question: raw, lang, ticketId, at: new Date().toISOString() }); } catch (e) {}
+      const ar = lang === 'ar';
+      text = (ar ? pick(['## 🤔 ممم… مخي لسه بيحمّل 🔄😅\n• مش متأكد إني فهمت قصدك، ممكن تقولها بطريقة تانية؟\n', '## 🤔 معلش، فاتتني دي 😅\n• ممكن توضّح أكتر شوية؟\n'])
+                  : pick(['## 🤔 Hmm… my brain is still buffering 🔄😅\n• I am not sure I got that, could you rephrase?\n', '## 🤔 Sorry, I missed that 😅\n• Could you give me a bit more detail?\n']));
+      text += (ar ? '\n## 💡 جرّب تسألني عن\n' : '\n## 💡 Try asking me about\n') +
+        ['• 🎁 ' + (ar ? 'ازاي اجرب البرنامج؟' : 'How can I try the program?'),
+         '• 💰 ' + (ar ? 'سعر البرنامج' : 'Program price'),
+         '• 📋 ' + (ar ? 'البرامج المتاحة' : 'Available programs'),
+         '• 🛠️ ' + (ar ? 'عندي مشكلة' : 'I have a problem'),
+         '• 😂 ' + (ar ? 'قولي نكتة' : 'Tell me a joke')].join('\n');
+      text += '\n\n> ' + (ar ? '🧑‍💼 أو اكتب «موظف» وهديك أرقام التواصل المباشر.' : '🧑‍💼 Or type “agent” to get our direct contact numbers.');
+      followKey = null; st.offer = null;
+    }
+
+    if (text) {
+      if (followKey) text += '\n\n' + (FOLLOW[followKey] || FOLLOW.default)[lang] + (answered % 3 === 2 ? '\n' + END_HINT[lang] : '');
+      await send(text);
+    }
+  } catch (err) {
+    console.error('❌ خطأ في معالجة رد البوت:', err);
+    try { await sendBotMessage(ticketId, '❌ حصل خطأ بسيط، حاول تكتب سؤالك تاني. / Something went wrong, please try again.'); } catch (e) {}
+  }
+}
+
+/* ---------- rich message formatter ---------- */
+function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+function inline(s) {
+  s = esc(s);
+  s = s.replace(/(https?:\/\/[^\s<]+)/g, (u) => {
+    let t = ''; const m = u.match(/[.,;:!?)،]+$/); if (m) { t = m[0]; u = u.slice(0, -t.length); }
+    let ic = '🔗'; if (u.includes('wa.me')) ic = '💬'; else if (u.includes('facebook')) ic = '📘'; else if (u.includes('tiktok')) ic = '🎵';
+    return `<a class="ct-link" href="${u}" target="_blank" rel="noopener noreferrer">${ic} ${u}</a>${t}`;
+  });
+  return s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*\n]+)\*/g, '<strong>$1</strong>');
+}
+function fmt(text) {
+  if (!text) return '';
+  return String(text).split('\n').map(line => {
+    const t = line.trim();
+    if (!t) return '<div class="ct-gap"></div>';
+    if (t.startsWith('## ')) return `<div class="ct-h">${inline(t.slice(3))}</div>`;
+    if (t.startsWith('> ')) return `<div class="ct-note">${inline(t.slice(2))}</div>`;
+    if (/^[•·]\s?/.test(t)) return `<div class="ct-li"><span class="ct-dot"></span><span>${inline(t.replace(/^[•·]\s?/, ''))}</span></div>`;
+    return `<div class="ct-p">${inline(t)}</div>`;
+  }).join('');
+}
+
+window.handleBotResponse = handle;
+window.formatMessageWithLinks = fmt;
+window.getCompanyAnswer = () => INTENTS.find(i => i.id === 'company').a.ar;
+window.CTBot = { norm, prep, matchIntents, findProgram, INTENTS, detectLang, fmt, priceLabel, trialAnswer };
+})();
+
+</script>
+<script>
+/* ===================== CITY TECH — AR/EN switcher ===================== */
+(function () {
+'use strict';
+const RAW = `
+زائر|Guest
+غير مسجل الدخول|Not signed in
+👑 مدير|👑 Admin
+مدير|Admin
+الرئيسية|Home
+التذاكر|Tickets
+حول الشركة|About
+البريد الإلكتروني|Email
+رفع الملفات|Files
+حسابي|My account
+👑 لوحة المدير|👑 Admin panel
+تسجيل الدخول|Sign in
+إنشاء حساب|Create account
+تسجيل الخروج|Sign out
+مستخدم|User
+شريكك الموثوق في عالم البرمجيات والحلول الرقمية|Your trusted partner in software and digital solutions
+ابدأ الآن|Get started
+من نحن|About us
+سنوات خبرة|Years of experience
+مشروع منجز|Projects done
+خبير تقني|Tech experts
+رضا العملاء|Client satisfaction
+خدماتنا|Our services
+المتميزة|Premium
+نقدم حلولاً متكاملة تناسب احتياجاتك|Complete solutions tailored to your needs
+تطوير المواقع|Web development
+تصميم وتطوير مواقع احترافية متجاوبة|Professional, responsive websites
+تطبيقات الجوال|Mobile apps
+تطبيقات Android و iOS عالية الأداء|High-performance Android and iOS apps
+الحلول السحابية|Cloud solutions
+استضافة وحلول سحابية آمنة ومتكاملة|Secure, integrated hosting and cloud
+أنظمة إدارة|Management systems
+ERP، POS، والحضور لتنظيم أعمالك|ERP, POS and attendance to organize your business
+تصميم UI/UX|UI/UX design
+واجهات جذابة وتجربة استخدام مدروسة|Attractive interfaces and thoughtful UX
+الدعم الفني|Technical support
+دعم على مدار الساعة واستشارات مجانية|24/7 support and free consulting
+واتساب|WhatsApp
+فيسبوك|Facebook
+تيك توك|TikTok
+جميع الحقوق محفوظة|All rights reserved
+- جميع الحقوق محفوظة|- All rights reserved
+صنع في مصر|Made in Egypt
+أهلاً بك في|Welcome to
+اسم المستخدم|Username
+كلمة المرور|Password
+نسيت كلمة المرور؟|Forgot password?
+إنشاء حساب جديد|Create a new account
+العودة للرئيسية|Back to home
+نبذة عنا|About us
+خصائص الشركة|Company highlights
+خبرة تزيد عن 4 سنوات|4+ years of experience
+أكثر من 100 مشروع ناجح|100+ successful projects
+فريق عمل محترف من 25+ خبير|A professional team of 25+ experts
+دعم فني على مدار الساعة|24/7 technical support
+مميزاتنا|Our strengths
+حلول مبتكرة حسب احتياج العميل|Innovative solutions tailored to the client
+أمان وحماية عالية|High security and protection
+دعم فني واستشارات مجانية|Technical support and free consulting
+تحديثات دورية|Regular updates
+أرقام التواصل|Contact numbers
+فريق الإدارة|Management team
+محمد عماد عبد العاطي|Mohamed Emad Abdelaty
+المدير التنفيذي|CEO
+عبد الرحمن محمد صبحي|Abdelrahman Mohamed Sobhy
+مدير التكنولوجيا|CTO
+مرحباً بك|Welcome
+الرجاء تسجيل الدخول|Please sign in
+أنت غير مسجل الدخول. يرجى تسجيل الدخول لعرض بيانات حسابك.|You are not signed in. Please sign in to view your account.
+الاسم الكامل|Full name
+رقم الهاتف|Phone number
+نوع الحساب|Account type
+مجاني|Free
+تاريخ الإنشاء|Created on
+الخطوة 1 من 5|Step 1 of 5
+الخطوة 2 من 5|Step 2 of 5
+الخطوة 3 من 5|Step 3 of 5
+الخطوة 4 من 5|Step 4 of 5
+الخطوة 5 من 5|Step 5 of 5
+ما اسمك؟|What is your name?
+التالي|Next
+ما رقم هاتفك؟|What is your phone number?
+رجوع|Back
+اختر اسم المستخدم|Choose a username
+سيتم إضافة|will be added automatically
+تلقائياً|automatically
+اقتراحات متاحة:|Suggestions:
+إنشاء كلمة مرور|Create a password
+الشروط والأحكام|Terms and conditions
+شروط استخدام|Terms of use
+أوافق على الشروط والأحكام|I agree to the terms and conditions
+نسيت كلمة المرور|Forgot password
+أدخل اسم المستخدم الخاص بك|Enter your username
+العودة لتسجيل الدخول|Back to sign in
+تأكيد رقم الهاتف|Confirm phone number
+أدخل رقم هاتفك للتأكيد|Enter your phone number to confirm
+رقم الهاتف المسجل|Registered phone number
+تحقق|Verify
+كلمة مرور جديدة|New password
+أدخل كلمة المرور الجديدة|Enter the new password
+تغيير كلمة المرور|Change password
+لوحة التحكم|Dashboard
+مرحباً|Hello
+رسالة جديدة|New message
+صندوق الوارد|Inbox
+المرسلة|Sent
+مساحة التخزين|Storage
+لا توجد رسائل|No messages
+رسالة|message
+إلى|To
+يمكنك إرسال إلى Gmail أو أي بريد إلكتروني آخر|You can send to Gmail or any other email
+الموضوع|Subject
+المحتوى|Content
+إرسال|Send
+إلغاء|Cancel
+من:|From:
+إلى:|To:
+التاريخ:|Date:
+الحالة:|Status:
+رد|Reply
+حذف|Delete
+غرفة الاجتماعات|Meeting room
+إنشاء اجتماع جديد|Create new meeting
+الكل|All
+قادمة|Upcoming
+حية|Live
+منتهية|Ended
+لا توجد اجتماعات حالياً|No meetings right now
+إنشاء أول اجتماع|Create your first meeting
+عنوان الاجتماع|Meeting title
+التاريخ|Date
+الوقت|Time
+مدة الاجتماع|Duration
+دقيقة|minutes
+ساعتان|2 hours
+3 ساعات|3 hours
+إعدادات الاجتماع|Meeting settings
+كاميرا|Camera
+مايك|Mic
+شير سكرين|Screen share
+شات|Chat
+تسجيل|Recording
+غرفة انتظار|Waiting room
+إنشاء الاجتماع|Create meeting
+الاجتماع|Meeting
+مشارك|participant
+نسخ الرابط|Copy link
+خروج|Leave
+إنهاء|End
+الشات|Chat
+إضافة تذكرة|Add ticket
+نشطة|Active
+قيد الانتظار|Pending
+لا توجد تذاكر حالياً|No tickets right now
+إنشاء أول تذكرة|Create your first ticket
+تذكرة جديدة|New ticket
+اختر البرنامج|Choose a program
+-- اختر البرنامج --|-- Choose a program --
+اختر البرنامج الذي تريد الاستفسار عنه|Choose the program you want to ask about
+اسم العميل|Client name
+وصف المشكلة|Problem description
+إنشاء التذكرة|Create ticket
+المساحة المستخدمة|Used space
+ملف|file
+متاح|Available
+رفع ملف جديد|Upload a new file
+رفع|Upload
+صور|Images
+مستندات|Documents
+فيديو|Video
+صوت|Audio
+أخرى|Other
+لا توجد ملفات مرفوعة|No uploaded files
+قم برفع ملفاتك الأولى الآن|Upload your first files now
+رفع أول ملف|Upload first file
+اسم الملف|File name
+اختر الملف|Choose file
+التصنيف|Category
+صورة|Image
+مستند|Document
+الرؤية|Visibility
+عام (الكل يمكنه التحميل)|Public (anyone can download)
+خاص (فقط أنت)|Private (only you)
+المدير فقط|Admin only
+رفع الملف|Upload file
+الملف|File
+رفع بواسطة|Uploaded by
+تحميل الملف|Download file
+نسخ رابط التحميل|Copy download link
+رابط التحميل المباشر|Direct download link
+الإحصائيات|Statistics
+إدارة البرامج|Programs
+المستخدمين|Users
+التقييمات|Ratings
+إجمالي التذاكر|Total tickets
+تذاكر نشطة|Active tickets
+تم الحل|Resolved
+البرامج|Programs
+إجمالي التقييمات|Total ratings
+متوسط التقييم|Average rating
+توزيع التقييمات|Rating distribution
+جاري التحميل...|Loading...
+آخر التذاكر|Latest tickets
+آخر التقييمات|Latest ratings
+جميع التذاكر|All tickets
+إضافة برنامج جديد|Add new program
+جميع المستخدمين|All users
+تحديث|Refresh
+جاري تحميل المستخدمين...|Loading users...
+تقييمات العملاء|Customer ratings
+جاري تحميل التقييمات...|Loading ratings...
+اسم البرنامج|Program name
+سعر البرنامج|Program price
+نوع السعر|Price type
+شهري|Monthly
+سنوي|Yearly
+دائم (مرة واحدة)|Lifetime (one-time)
+مخصص (اتصل بنا)|Custom (contact us)
+تفاصيل إضافية عن السعر (اختياري)|Extra price details (optional)
+سيتم عرض سعر البرنامج للعملاء عند السؤال عنه|The price is shown to clients when they ask
+إضافة البرنامج|Add program
+تحديث البرنامج|Update program
+تعديل البرنامج|Edit program
+شات التذكرة|Ticket chat
+العميل:|Client:
+نشط|Active
+البوت: مفعل|Bot: active
+بدء المحادثة مع البوت...|Starting chat with the bot...
+دخول المدير|Admin join
+خروج من وضع المدير|Leave admin mode
+العودة للتذاكر|Back to tickets
+تحدث مع البوت|Chat with the bot
+جاري رفع الملف|Uploading file
+تم|Done
+إغلاق|Close
+إعادة المحاولة|Retry
+حجم الملف|File size
+تاريخ الرفع|Upload date
+رافع الملف|Uploader
+مرات التحميل|Downloads
+عذراً!|Sorry!
+الملف غير موجود أو تم حذفه|The file does not exist or was deleted
+ملف خاص|Private file
+هذا الملف خاص ولا يمكن تحميله إلا من قبل صاحبه|This file is private and can only be downloaded by its owner
+تواصل معنا|Contact us
+العودة|Back
+البوت|Bot
+المساعد الذكي|Smart assistant
+التجربة المجانية|Free trial
+رابط التجربة|Trial link
+اسم مستخدم التجربة|Trial username
+كلمة مرور التجربة|Trial password
+ملاحظات التجربة|Trial notes
+`;
+const PAIRS = RAW.trim().split('\n').map(l => l.split('|')).filter(p => p.length === 2 && p[0].trim());
+const EX = new Map(PAIRS.map(([a, b]) => [a.trim(), b.trim()]));
+const esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const SUB = PAIRS.filter(([a]) => a.trim().length >= 4).map(([a, b]) => [new RegExp('(?<![\\u0600-\\u06FF])' + esc(a.trim()) + '(?![\\u0600-\\u06FF])', 'g'), b.trim(), a.trim()]).sort((x, y) => y[2].length - x[2].length);
+const AR = /[\u0600-\u06FF]/;
+let lang = localStorage.getItem('ct_lang') === 'en' ? 'en' : 'ar';
+let busy = false;
+
+function tr(s) {
+  const t = s.trim(); if (!t) return s;
+  const e = EX.get(t.replace(/\s+/g, ' ')); if (e) return s.replace(t, e);
+  let out = s;
+  for (const [re, b] of SUB) { re.lastIndex = 0; out = out.replace(re, b); }
+  return out;
+}
+function textNodes(root) {
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode: n => (n.parentNode && /^(SCRIPT|STYLE|TEXTAREA|NOSCRIPT)$/.test(n.parentNode.nodeName)) || (n.parentNode && n.parentNode.closest && n.parentNode.closest('[data-no-i18n]')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+  });
+  const a = []; while (w.nextNode()) a.push(w.currentNode); return a;
+}
+function doNode(n) {
+  if (n.__ctEn !== undefined && n.nodeValue === n.__ctEn) return;
+  if (!AR.test(n.nodeValue)) return;
+  const orig = n.nodeValue, t = tr(orig);
+  if (t !== orig) { n.__ctAr = orig; n.__ctEn = t; n.nodeValue = t; }
+}
+function doAttrs(root) {
+  (root.querySelectorAll ? root.querySelectorAll('[placeholder],[title]') : []).forEach(el => {
+    ['placeholder', 'title'].forEach(at => {
+      const v = el.getAttribute(at); if (!v) return;
+      if (el['__ct_' + at] && el.getAttribute(at) === el['__ct_' + at + 'En']) return;
+      if (AR.test(v)) { const t = tr(v); if (t !== v) { el['__ct_' + at] = v; el['__ct_' + at + 'En'] = t; el.setAttribute(at, t); } }
+    });
+  });
+}
+function toEn(root) { busy = true; textNodes(root).forEach(doNode); doAttrs(root); busy = false; }
+function toAr() {
+  busy = true;
+  textNodes(document.body).forEach(n => { if (n.__ctAr !== undefined && n.nodeValue === n.__ctEn) { n.nodeValue = n.__ctAr; } });
+  document.querySelectorAll('[placeholder],[title]').forEach(el => ['placeholder', 'title'].forEach(at => { if (el['__ct_' + at] && el.getAttribute(at) === el['__ct_' + at + 'En']) el.setAttribute(at, el['__ct_' + at]); }));
+  busy = false;
+}
+function apply() {
+  const en = lang === 'en';
+  document.documentElement.lang = en ? 'en' : 'ar';
+  document.documentElement.dir = en ? 'ltr' : 'rtl';
+  document.documentElement.classList.toggle('lang-en', en);
+  document.querySelectorAll('.ct-lang-label').forEach(e => e.textContent = en ? 'عربي' : 'EN');
+  if (en) toEn(document.body); else toAr();
+}
+window.ctToggleLang = function () {
+  lang = lang === 'en' ? 'ar' : 'en';
+  localStorage.setItem('ct_lang', lang);
+  apply();
+  if (typeof showToast === 'function') showToast(lang === 'en' ? '🌐 Language: English' : '🌐 اللغة: العربية');
+};
+window.ctLang = () => lang;
+new MutationObserver(muts => {
+  if (busy || lang !== 'en') return;
+  busy = true;
+  muts.forEach(m => {
+    if (m.type === 'characterData') doNode(m.target);
+    m.addedNodes && m.addedNodes.forEach(n => {
+      if (n.nodeType === 3) doNode(n);
+      else if (n.nodeType === 1) { textNodes(n).forEach(doNode); doAttrs(n); }
+    });
+  });
+  busy = false;
+}).observe(document.documentElement, { childList: true, subtree: true, characterData: true });
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply); else apply();
+})();
+
+</script>
 </body>
 </html>
